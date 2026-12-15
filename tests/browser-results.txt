@@ -1,0 +1,1 @@
+PASS: inline HTML render (local file navigation blocked by environment policy), selection, routes, unknown, automatic contrast, linked rule audit, narrower rule, dry/glass/target changes, RTL, export, persisted selection, remove, clear, search, mobile overflow, no JavaScript errors
