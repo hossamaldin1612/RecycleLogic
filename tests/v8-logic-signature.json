@@ -1,0 +1,2105 @@
+{
+  "items": [
+    {
+      "id": "water",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "bottle",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "pet",
+        "preparedPet": true
+      },
+      "condition": "dry",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "bag",
+      "cat": "plastic",
+      "type": "bag",
+      "icon": "bag",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "bag",
+        "preparedPet": false
+      },
+      "family": "plastic-bag",
+      "sourceIds": [
+        "T23",
+        "BAN26"
+      ]
+    },
+    {
+      "id": "can",
+      "cat": "metal",
+      "type": "metal",
+      "icon": "can",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "metal",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "aluminium-can",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "box",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "box",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "jar",
+      "cat": "glass",
+      "type": "glass",
+      "icon": "jar",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "glass",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "glass-container",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "shirt",
+      "cat": "special",
+      "type": "textile",
+      "icon": "shirt",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "textile",
+        "preparedPet": false
+      },
+      "family": "textile",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ]
+    },
+    {
+      "id": "straw",
+      "cat": "plastic",
+      "type": "straw",
+      "icon": "straw",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "straw",
+        "preparedPet": false
+      },
+      "family": "straw",
+      "sourceIds": [
+        "T23",
+        "BAN26"
+      ]
+    },
+    {
+      "id": "juice",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "juice",
+      "mark": true,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": true,
+        "mark": true,
+        "type": "pet",
+        "preparedPet": true
+      },
+      "condition": "dry",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "paper",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "paper",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "plain-paper",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "phone",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "phone",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "electronics",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "banana",
+      "cat": "food",
+      "type": "food",
+      "icon": "banana",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "excluded"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": false,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "yogurt",
+      "cat": "plastic",
+      "type": "other",
+      "icon": "cup",
+      "mark": null,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "other",
+        "preparedPet": false
+      },
+      "family": "yogurt",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "cereal",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "cereal",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "soda",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "soda",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": true,
+        "mark": false,
+        "type": "pet",
+        "preparedPet": true
+      },
+      "condition": "dry",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "bagcode",
+      "cat": "plastic",
+      "type": "bag",
+      "icon": "bagcode",
+      "mark": true,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": null,
+        "mark": true,
+        "type": "bag",
+        "preparedPet": false
+      },
+      "family": "plastic-bag",
+      "sourceIds": [
+        "T23",
+        "BAN26"
+      ]
+    },
+    {
+      "id": "towel",
+      "cat": "special",
+      "type": "textile",
+      "icon": "towel",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "textile",
+        "preparedPet": false
+      },
+      "family": "textile",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ]
+    },
+    {
+      "id": "apple",
+      "cat": "food",
+      "type": "food",
+      "icon": "apple",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "excluded"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": false,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "bottleGlass",
+      "cat": "glass",
+      "type": "glass",
+      "icon": "glass",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "glass",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "glass-container",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "battery",
+      "cat": "special",
+      "type": "hazard",
+      "icon": "battery",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "family": "battery",
+      "sourceIds": [
+        "FIRE26",
+        "QCC1224",
+        "T25"
+      ]
+    },
+    {
+      "id": "carton",
+      "cat": "paper",
+      "type": "other",
+      "icon": "carton",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "mixed",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "other",
+        "preparedPet": false
+      },
+      "family": "carton",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "tablet",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "tablet",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "electronics",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "envelope",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "envelope",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "plain-paper",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "tea",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "tea",
+      "mark": true,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": true,
+        "mark": true,
+        "type": "pet",
+        "preparedPet": true
+      },
+      "condition": "dry",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "straw2",
+      "cat": "plastic",
+      "type": "straw",
+      "icon": "straw2",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "straw",
+        "preparedPet": false
+      },
+      "family": "straw",
+      "sourceIds": [
+        "T23",
+        "BAN26"
+      ]
+    },
+    {
+      "id": "metal2",
+      "cat": "metal",
+      "type": "metal",
+      "icon": "can2",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "pickup",
+        "loop": "pickup"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "metal",
+        "preparedPet": false
+      },
+      "family": "aluminium-can",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "orange",
+      "cat": "food",
+      "type": "food",
+      "icon": "orange",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "excluded"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": false,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "oil",
+      "cat": "special",
+      "type": "oil",
+      "icon": "oil",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": false,
+        "mark": null,
+        "type": "oil",
+        "preparedPet": false
+      },
+      "family": "oil",
+      "sourceIds": [
+        "QCC1217",
+        "QCC1224"
+      ]
+    },
+    {
+      "id": "bulb",
+      "cat": "special",
+      "type": "hazard",
+      "icon": "bulb",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "excluded",
+        "loop": "confirm"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "family": "bulb",
+      "sourceIds": [
+        "T23",
+        "QCC1224"
+      ]
+    },
+    {
+      "id": "shampoo",
+      "cat": "plastic",
+      "type": "other",
+      "icon": "bottle",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "pickup",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "other",
+        "preparedPet": false
+      },
+      "family": "shampoo",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "tuna",
+      "cat": "metal",
+      "type": "other",
+      "icon": "can",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "pickup",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "other",
+        "preparedPet": false
+      },
+      "family": "tuna",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "brokenGlass",
+      "cat": "glass",
+      "type": "brokenGlass",
+      "icon": "glass",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "brokenGlass",
+        "preparedPet": false
+      },
+      "family": "brokenGlass",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "meds",
+      "cat": "special",
+      "type": "medicine",
+      "icon": "medicine",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": null,
+        "dry": null,
+        "mark": null,
+        "type": "medicine",
+        "preparedPet": false
+      },
+      "family": "meds",
+      "sourceIds": [
+        "DOH26"
+      ]
+    },
+    {
+      "id": "newspaper",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "paper",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "plain-paper",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "paperbag",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "bag",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "paperbag",
+      "sourceIds": [
+        "T23",
+        "BAN26"
+      ]
+    },
+    {
+      "id": "laptop",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "tablet",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "electronics",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "wetpet",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "bottle",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "pet",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "water",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "wetbox",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "box",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "wet",
+      "stateOf": "box",
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "pizza",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "box",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "pizza",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "ceramic",
+      "cat": "special",
+      "type": "ceramic",
+      "icon": "cup",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "ceramic",
+        "preparedPet": false
+      },
+      "family": "ceramic",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "drawing",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "paper",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "plain-paper",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "shoebox",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "box",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "dry",
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "tube",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "tube",
+      "mark": false,
+      "paths": {
+        "tad": "green",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": true,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "receipt",
+      "cat": "paper",
+      "type": "receipt",
+      "icon": "receipt",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "receipt",
+        "preparedPet": false
+      },
+      "family": "receipt",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "tissue",
+      "cat": "paper",
+      "type": "tissue",
+      "icon": "tissue",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "tissue",
+        "preparedPet": false
+      },
+      "family": "tissue",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "coffeecup",
+      "cat": "paper",
+      "type": "coated",
+      "icon": "coffeecup",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "mixed",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "coated",
+        "preparedPet": false
+      },
+      "family": "coated-cup",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "detergent",
+      "cat": "plastic",
+      "type": "other",
+      "icon": "detergent",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "other",
+        "preparedPet": false
+      },
+      "family": "detergent-bottle",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "cap",
+      "cat": "plastic",
+      "type": "cap",
+      "icon": "cap",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "cap",
+        "preparedPet": false
+      },
+      "family": "cap",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "foil",
+      "cat": "metal",
+      "type": "foil",
+      "icon": "foil",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": null,
+        "dry": null,
+        "mark": null,
+        "type": "foil",
+        "preparedPet": false
+      },
+      "family": "foil",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "spoon",
+      "cat": "metal",
+      "type": "utensil",
+      "icon": "spoon",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "utensil",
+        "preparedPet": false
+      },
+      "family": "utensil",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "mirror",
+      "cat": "glass",
+      "type": "mirror",
+      "icon": "mirror",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "mirror",
+        "preparedPet": false
+      },
+      "family": "mirror",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "drinkingglass",
+      "cat": "glass",
+      "type": "glassware",
+      "icon": "drinkingglass",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "glassware",
+        "preparedPet": false
+      },
+      "family": "glassware",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "eggshell",
+      "cat": "food",
+      "type": "food",
+      "icon": "eggshell",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "rice",
+      "cat": "food",
+      "type": "food",
+      "icon": "rice",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "bread",
+      "cat": "food",
+      "type": "food",
+      "icon": "bread",
+      "mark": false,
+      "paths": {
+        "tad": "black",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "food",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "food",
+        "preparedPet": false
+      },
+      "family": "food-scraps",
+      "sourceIds": [
+        "T23",
+        "QCC1217"
+      ]
+    },
+    {
+      "id": "jeans",
+      "cat": "special",
+      "type": "textile",
+      "icon": "jeans",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "textile",
+        "preparedPet": false
+      },
+      "family": "textile",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ]
+    },
+    {
+      "id": "charger",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "charger",
+      "mark": false,
+      "paths": {
+        "tad": "special",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "electronics",
+      "sourceIds": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "sofa",
+      "cat": "special",
+      "type": "furniture",
+      "icon": "sofa",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "furniture",
+        "preparedPet": false
+      },
+      "family": "furniture",
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    },
+    {
+      "id": "branches",
+      "cat": "special",
+      "type": "garden",
+      "icon": "branches",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "garden",
+        "preparedPet": false
+      },
+      "family": "garden",
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    },
+    {
+      "id": "juiceWet",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "juice",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": false,
+        "mark": true,
+        "type": "pet",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "juice",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "sodaWet",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "soda",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": false,
+        "mark": false,
+        "type": "pet",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "soda",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "teaWet",
+      "cat": "plastic",
+      "type": "pet",
+      "icon": "tea",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "plastic",
+        "packaging": true,
+        "dry": false,
+        "mark": true,
+        "type": "pet",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "tea",
+      "family": "pet",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "canWet",
+      "cat": "metal",
+      "type": "metal",
+      "icon": "can",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "metal",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "can",
+      "family": "aluminium-can",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "jarWet",
+      "cat": "glass",
+      "type": "glass",
+      "icon": "jar",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "glass",
+        "preparedPet": false
+      },
+      "condition": "residue",
+      "stateOf": "jar",
+      "family": "glass-container",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "bottleGlassWet",
+      "cat": "glass",
+      "type": "glass",
+      "icon": "glass",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "glass",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "glass",
+        "preparedPet": false
+      },
+      "condition": "liquid",
+      "stateOf": "bottleGlass",
+      "family": "glass-container",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "paperWet",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "paper",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": false,
+        "dry": false,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "wet",
+      "stateOf": "paper",
+      "family": "plain-paper",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "shoeboxWet",
+      "cat": "paper",
+      "type": "paper",
+      "icon": "box",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "paper",
+        "packaging": true,
+        "dry": false,
+        "mark": null,
+        "type": "paper",
+        "preparedPet": false
+      },
+      "condition": "wet",
+      "stateOf": "shoebox",
+      "family": "cardboard",
+      "sourceIds": [
+        "T23"
+      ]
+    },
+    {
+      "id": "hot-charcoal",
+      "cat": "special",
+      "type": "hazard",
+      "icon": "charcoal",
+      "mark": false,
+      "paths": {
+        "tad": "safety",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "condition": "hot",
+      "family": "charcoal",
+      "advisory": true,
+      "sourceIds": [
+        "FIRE26",
+        "LIWA26"
+      ]
+    },
+    {
+      "id": "cold-ash",
+      "cat": "special",
+      "type": "hazard",
+      "icon": "ash",
+      "mark": false,
+      "paths": {
+        "tad": "unknown",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "condition": "cold",
+      "stateOf": "hot-charcoal",
+      "family": "charcoal",
+      "advisory": true,
+      "sourceIds": [
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "powerbank",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "powerbank",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "battery-device",
+      "advisory": true,
+      "sourceIds": [
+        "FIRE26",
+        "POLICY",
+        "QCC1224"
+      ]
+    },
+    {
+      "id": "vape",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "vape",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "battery-device",
+      "advisory": true,
+      "sourceIds": [
+        "FIRE26",
+        "POLICY"
+      ]
+    },
+    {
+      "id": "gas-canister",
+      "cat": "metal",
+      "type": "hazard",
+      "icon": "gas",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "metal",
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "family": "gas",
+      "advisory": true,
+      "sourceIds": [
+        "FIRE26"
+      ]
+    },
+    {
+      "id": "mattress",
+      "cat": "special",
+      "type": "furniture",
+      "icon": "mattress",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "furniture",
+        "preparedPet": false
+      },
+      "family": "furniture",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    },
+    {
+      "id": "carpet",
+      "cat": "special",
+      "type": "furniture",
+      "icon": "carpet",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "furniture",
+        "preparedPet": false
+      },
+      "family": "furniture",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    },
+    {
+      "id": "chair",
+      "cat": "special",
+      "type": "furniture",
+      "icon": "chair",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "furniture",
+        "preparedPet": false
+      },
+      "family": "furniture",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    },
+    {
+      "id": "fridge",
+      "cat": "special",
+      "type": "electronic",
+      "icon": "fridge",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "electronic",
+        "preparedPet": false
+      },
+      "family": "appliance",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "AD26",
+        "POLICY"
+      ]
+    },
+    {
+      "id": "tyre",
+      "cat": "special",
+      "type": "tyre",
+      "icon": "tyre",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "tyre",
+        "preparedPet": false
+      },
+      "family": "tyre",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "TYRE20",
+        "ESG25",
+        "QCC1224"
+      ]
+    },
+    {
+      "id": "paint-can",
+      "cat": "special",
+      "type": "hazard",
+      "icon": "paint",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": true,
+        "dry": null,
+        "mark": null,
+        "type": "hazard",
+        "preparedPet": false
+      },
+      "family": "paint",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "POLICY"
+      ]
+    },
+    {
+      "id": "cartridge",
+      "cat": "special",
+      "type": "cartridge",
+      "icon": "cartridge",
+      "mark": false,
+      "paths": {
+        "tad": "confirm",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": "mixed",
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "cartridge",
+        "preparedPet": false
+      },
+      "family": "cartridge",
+      "advisory": true,
+      "sourceIds": [
+        "EAD21",
+        "QCC1224",
+        "HP"
+      ]
+    },
+    {
+      "id": "palm-frond",
+      "cat": "special",
+      "type": "garden",
+      "icon": "palm",
+      "mark": false,
+      "paths": {
+        "tad": "bulky",
+        "rec": "unknown",
+        "loop": "unknown"
+      },
+      "attrs": {
+        "material": null,
+        "packaging": false,
+        "dry": null,
+        "mark": null,
+        "type": "garden",
+        "preparedPet": false
+      },
+      "family": "garden",
+      "advisory": true,
+      "sourceIds": [
+        "T25",
+        "AD26"
+      ]
+    }
+  ],
+  "states": {
+    "water": [
+      "water",
+      "wetpet"
+    ],
+    "box": [
+      "box",
+      "wetbox"
+    ],
+    "juice": [
+      "juice",
+      "juiceWet"
+    ],
+    "soda": [
+      "soda",
+      "sodaWet"
+    ],
+    "tea": [
+      "tea",
+      "teaWet"
+    ],
+    "can": [
+      "can",
+      "canWet"
+    ],
+    "jar": [
+      "jar",
+      "jarWet"
+    ],
+    "bottleGlass": [
+      "bottleGlass",
+      "bottleGlassWet"
+    ],
+    "paper": [
+      "paper",
+      "paperWet"
+    ],
+    "shoebox": [
+      "shoebox",
+      "shoeboxWet"
+    ],
+    "hot-charcoal": [
+      "hot-charcoal",
+      "cold-ash"
+    ]
+  },
+  "predicates": [
+    {
+      "id": "plastic",
+      "field": "material",
+      "value": "plastic"
+    },
+    {
+      "id": "paper",
+      "field": "material",
+      "value": "paper"
+    },
+    {
+      "id": "metal",
+      "field": "material",
+      "value": "metal"
+    },
+    {
+      "id": "glass",
+      "field": "material",
+      "value": "glass"
+    },
+    {
+      "id": "pack",
+      "field": "packaging",
+      "value": true
+    },
+    {
+      "id": "dry",
+      "field": "dry",
+      "value": true
+    },
+    {
+      "id": "mark",
+      "field": "mark",
+      "value": true
+    },
+    {
+      "id": "pet",
+      "field": "preparedPet",
+      "value": true
+    },
+    {
+      "id": "bag",
+      "field": "type",
+      "value": "bag"
+    },
+    {
+      "id": "textile",
+      "field": "type",
+      "value": "textile"
+    },
+    {
+      "id": "electronic",
+      "field": "type",
+      "value": "electronic"
+    },
+    {
+      "id": "food",
+      "field": "material",
+      "value": "food"
+    }
+  ]
+}

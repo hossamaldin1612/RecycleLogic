@@ -1,0 +1,1 @@
+PASS: 11 reversible state groups, both controls retained, 88 state changes attempted across picker/results, multi-item persistence, navigation, 16 language/theme/viewport combinations; no JS errors.

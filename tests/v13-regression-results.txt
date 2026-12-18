@@ -1,0 +1,5 @@
+PASS: all 16 comparison exports match the current carousel selection, including wrap-around.
+PASS: combined sorting snapshot and completed rule audit export.
+PASS: cleared sorting snapshot has no stale comparison.
+PASS: bilingual battery-device warnings, unresolved-item contacts and research references.
+PASS: no JavaScript errors in V13 regression checks. External fonts blocked.

@@ -1,0 +1,29 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import json
+root=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=b.new_page(viewport={'width':1280,'height':900},accept_downloads=True);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.route('https://fonts.googleapis.com/**',lambda route:route.abort())
+ page.set_content((root/'index.html').read_text());assert page.locator('#sortview').is_visible();assert page.locator('.empty').first.is_visible()
+ assert page.locator('.tab').count()==2
+ page.locator('[data-item=water]').click();assert page.locator('.group.green .row').count()==1;assert page.locator('.tip h3').inner_text()=='Same object, different condition'
+ page.locator('[data-condition=water]').select_option('wetpet');assert page.locator('.group.green').count()==0;assert page.locator('.group.unknown .row').count()==1;assert page.locator('#count').inner_text()=='1 selected';assert 'liquid' in page.locator('[data-item=water] .name').inner_text()
+ page.locator('[data-condition=water]').select_option('water');assert page.locator('.group.green .row').count()==1
+ page.locator('#search').fill('plastic bag');page.locator('[data-item=bag]').click();page.locator('#search').fill('');assert page.locator('.group.black .row').count()==1;assert page.locator('.tip .example').count()==2;assert page.locator('[data-try]').count()==1
+ page.locator('#nextcompare').click();assert '2/' in page.locator('#nextcompare').inner_text()
+ page.locator('[data-item=box]').click();page.locator('[data-condition=box]').select_option('wetbox');assert page.locator('.group.unknown .row').count()==1
+ page.locator('[data-condition=box]').select_option('box');page.evaluate('window.scrollTo(0,0)');page.screenshot(path=str(root/'tests'/'sort-preview.png'),full_page=True)
+ page.locator('#ruletab').click();page.locator('[data-quick=pack]').click();assert page.locator('.audit-head.bad').is_visible();assert '8 excluded' in page.locator('.repair-count').inner_text();page.locator('.try-narrow summary').click();assert 'not rejected' in page.locator('.try-narrow').inner_text();page.screenshot(path=str(root/'tests'/'rule-preview.png'),full_page=True)
+ page.locator('[data-narrow]').click();assert page.locator('#extra').input_value()=='pet';assert page.locator('.exceptions').count()==0
+ page.locator('#sorttab').click();assert page.locator('#count').inner_text()=='3 selected';page.locator('#clear').click()
+ page.locator('#search').fill('sofa');page.locator('[data-item=sofa]').click();assert page.locator('.group.bulky a').get_attribute('href')=='https://www.tamm.abudhabi/'
+ page.locator('#search').fill('meds');assert page.locator('[data-item=meds]').count()==0 # unknown alias tested below
+ page.locator('#search').fill('medicine');page.locator('[data-item=meds]').click();assert page.locator('.group.confirm a').count()==1
+ page.locator('#clear').click();page.locator('#lang').click();page.locator('#search').fill('غرشة');assert page.locator('[data-item=water]').count()==1;page.locator('[data-item=water]').click();page.locator('[data-condition=water]').select_option('wetpet');assert page.locator('.group.unknown').count()==1
+ page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');assert page.locator('html').get_attribute('dir')=='rtl';page.locator('#theme').click();assert page.locator('html').get_attribute('data-theme')=='dark';assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');page.screenshot(path=str(root/'tests'/'mobile-dark.png'),full_page=True)
+ page.locator('#theme').click();page.locator('#researchtitle').click()
+ with page.expect_download() as d:page.locator('#export').click()
+ payload=json.loads(Path(d.value.path()).read_text());assert payload['version']=='6-plus' and payload['selected'][0]['id']=='wetpet'
+ assert not errors,errors;b.close()
+ print('PASS: 2 tabs, reversible condition updates, selection count, selected contrast, alternate comparison, repair disclosure, rule repair, persistent selection across tabs, TAMM and DoH action links, Arabic synonyms, RTL mobile width, dark mode, JSON export, zero JS errors. Fonts deliberately blocked to test offline fallback.')

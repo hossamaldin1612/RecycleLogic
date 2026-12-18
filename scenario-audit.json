@@ -1,0 +1,1251 @@
+{
+  "review_date": "2026-12-18",
+  "scope": "pre-implementation desk review; not a new production dataset",
+  "sources": {
+    "T23": "https://www.aard.gov.ae/Media-Centre/News/20-05-2023-2",
+    "T25": "https://www.tadweer.ae/wp-content/uploads/2025/08/Tadweer-Group-Services-Guide.pdf#page=20",
+    "AD26": "https://www.tadweer.ae/media/al-dhafra-mobilisation-awareness-campaign-tajmeee-waste-collection",
+    "DOH26": "https://www.doh.gov.ae/-/media/Feature/Resources/Guidelines/2026/230326_Safe-disposal-Guideline.ashx",
+    "QCC1217": "https://jawdah.qcc.abudhabi.ae/en/Registration/QCCServices/Services/STD/ISGL/ISGL-LIST/WM-1217.pdf#page=12",
+    "QCC1224": "https://jawdah.qcc.abudhabi.ae/en/Registration/QCCServices/Services/STD/ISGL/ISGL-LIST/WM-1224.pdf#page=10",
+    "FIRE26": "https://www.wam.ae/en/article/c3s4etz-tadweer-launches-%E2%80%98bins-without-fires%E2%80%99-campaign",
+    "BAN26": "https://moccae.gov.ae/ar/media-center/news/16/12/2025/uae-advances-global-climate-leadership-at-g20-ecswg-ministerial-meeting-launches-agri-business-97e1d",
+    "LIWA26": "https://www.wam.ae/en/article/c3ojsv8-tadweer-group-joins-liwa-festival-national-unity",
+    "RUWAIS21": "https://www.wasterecyclingmea.com/tadweer-opens-new-civic-amenity-for-recyclable-waste-in-ruwais-in-al-dhafra-region",
+    "CONTACT": "https://www.dmt.gov.ae/en/drm/ContactUs"
+  },
+  "scenarios": [
+    {
+      "id": "water",
+      "name": {
+        "en": "PET water bottle (empty, dry)",
+        "ar": "زجاجة مياه PET فارغة وجافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "bag",
+      "name": {
+        "en": "Dry plastic shopping bag",
+        "ar": "كيس تسوق بلاستيكي جاف"
+      },
+      "current_route": "black",
+      "review_status": "historical-category",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "BAN26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Explicitly label historical single-use example; do not confuse marketing restrictions with disposal instructions."
+    },
+    {
+      "id": "can",
+      "name": {
+        "en": "Aluminium drink can (dry)",
+        "ar": "علبة مشروب ألمنيوم جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "box",
+      "name": {
+        "en": "Dry cardboard box",
+        "ar": "صندوق كرتون جاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "jar",
+      "name": {
+        "en": "Intact dry glass jar",
+        "ar": "مرطبان زجاجي سليم وجاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "shirt",
+      "name": {
+        "en": "Old T-shirt",
+        "ar": "قميص قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance."
+    },
+    {
+      "id": "straw",
+      "name": {
+        "en": "Dry plastic drinking straw",
+        "ar": "مصاصة بلاستيكية جافة"
+      },
+      "current_route": "black",
+      "review_status": "historical-category",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "BAN26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Explicitly label historical single-use example; do not confuse marketing restrictions with disposal instructions."
+    },
+    {
+      "id": "juice",
+      "name": {
+        "en": "PET juice bottle (dry, marked)",
+        "ar": "زجاجة عصير PET جافة عليها رمز"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "paper",
+      "name": {
+        "en": "Dry office paper",
+        "ar": "ورق مكتبي جاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "phone",
+      "name": {
+        "en": "Old mobile phone",
+        "ar": "هاتف محمول قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance. For battery-containing devices, keep out of general waste; use appropriate collection."
+    },
+    {
+      "id": "banana",
+      "name": {
+        "en": "Banana peel",
+        "ar": "قشرة موز"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "yogurt",
+      "name": {
+        "en": "Plastic yoghurt cup (PP)",
+        "ar": "كوب زبادي بلاستيكي PP"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "cereal",
+      "name": {
+        "en": "Dry cereal carton (cardboard)",
+        "ar": "علبة حبوب إفطار كرتونية جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "soda",
+      "name": {
+        "en": "PET soft-drink bottle (dry, no visible mark)",
+        "ar": "زجاجة مشروب PET جافة بلا رمز ظاهر"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "bagcode",
+      "name": {
+        "en": "Plastic carrier bag with resin code (example)",
+        "ar": "كيس بلاستيكي يحمل رمز نوع الراتنج (مثال)"
+      },
+      "current_route": "black",
+      "review_status": "historical-category",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "BAN26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Explicitly label historical single-use example; do not confuse marketing restrictions with disposal instructions."
+    },
+    {
+      "id": "towel",
+      "name": {
+        "en": "Old cotton towel",
+        "ar": "منشفة قطنية قديمة"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance."
+    },
+    {
+      "id": "apple",
+      "name": {
+        "en": "Apple core",
+        "ar": "بقايا تفاحة"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "bottleGlass",
+      "name": {
+        "en": "Intact dry glass beverage bottle",
+        "ar": "زجاجة مشروب زجاجية سليمة وجافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "battery",
+      "name": {
+        "en": "Used household battery",
+        "ar": "بطارية منزلية مستعملة"
+      },
+      "current_route": "confirm",
+      "review_status": "safety-referral",
+      "proposed_route": "confirm",
+      "source_ids": [
+        "FIRE26",
+        "QCC1224",
+        "T25"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Keep out of general waste; verify dedicated battery collection; excluded from bulky service."
+    },
+    {
+      "id": "carton",
+      "name": {
+        "en": "Multilayer drink carton",
+        "ar": "عبوة مشروب متعددة الطبقات"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "tablet",
+      "name": {
+        "en": "Old tablet",
+        "ar": "جهاز لوحي قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance. For battery-containing devices, keep out of general waste; use appropriate collection."
+    },
+    {
+      "id": "envelope",
+      "name": {
+        "en": "Dry plain paper envelope",
+        "ar": "ظرف ورقي عادي جاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "tea",
+      "name": {
+        "en": "PET tea bottle (dry, marked)",
+        "ar": "زجاجة شاي PET جافة عليها رمز"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "straw2",
+      "name": {
+        "en": "Plastic juice-box straw",
+        "ar": "مصاصة بلاستيكية لعبوة عصير"
+      },
+      "current_route": "black",
+      "review_status": "historical-category",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "BAN26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Explicitly label historical single-use example; do not confuse marketing restrictions with disposal instructions."
+    },
+    {
+      "id": "metal2",
+      "name": {
+        "en": "Dry aluminium sparkling-water can",
+        "ar": "علبة مياه غازية ألمنيوم جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "orange",
+      "name": {
+        "en": "Orange peel",
+        "ar": "قشرة برتقال"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "oil",
+      "name": {
+        "en": "Used cooking oil",
+        "ar": "زيت طبخ مستعمل"
+      },
+      "current_route": "unknown",
+      "review_status": "design-standard-lead",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "QCC1217",
+        "QCC1224"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Dedicated used cooking oil stream specified in design guidance; confirm acceptance before visiting; not a food bin."
+    },
+    {
+      "id": "bulb",
+      "name": {
+        "en": "Used light bulb",
+        "ar": "مصباح مستعمل"
+      },
+      "current_route": "confirm",
+      "review_status": "needs-identification",
+      "proposed_route": "confirm",
+      "source_ids": [
+        "T23",
+        "QCC1224"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Identify lamp type; do not invent a collection route."
+    },
+    {
+      "id": "shampoo",
+      "name": {
+        "en": "Empty HDPE shampoo bottle",
+        "ar": "زجاجة شامبو HDPE فارغة"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "tuna",
+      "name": {
+        "en": "Dry steel food can",
+        "ar": "علبة طعام فولاذية جافة"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "brokenGlass",
+      "name": {
+        "en": "Broken glass (safely packed)",
+        "ar": "زجاج مكسور مغلف بأمان"
+      },
+      "current_route": "black",
+      "review_status": "safety-conditional",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Only safely packed broken glass under 2023 guidance; no loose-shard recommendation."
+    },
+    {
+      "id": "meds",
+      "name": {
+        "en": "Expired medicines",
+        "ar": "أدوية منتهية الصلاحية"
+      },
+      "current_route": "confirm",
+      "review_status": "provider-referral",
+      "proposed_route": "confirm",
+      "source_ids": [
+        "DOH26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Contact dispensing provider/network; exceptions need provider-specific guidance; no donation/reuse."
+    },
+    {
+      "id": "newspaper",
+      "name": {
+        "en": "Dry newspaper",
+        "ar": "صحيفة جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "paperbag",
+      "name": {
+        "en": "Plain dry paper bag",
+        "ar": "كيس ورقي عادي جاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23",
+        "BAN26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage. Keep this as a dry paper example, not a claim of legal availability of single-use shopping bags."
+    },
+    {
+      "id": "laptop",
+      "name": {
+        "en": "Old laptop computer",
+        "ar": "حاسوب محمول قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance. For battery-containing devices, keep out of general waste; use appropriate collection."
+    },
+    {
+      "id": "wetpet",
+      "name": {
+        "en": "PET water bottle containing liquid",
+        "ar": "زجاجة مياه PET فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "wetbox",
+      "name": {
+        "en": "Wet cardboard box",
+        "ar": "صندوق كرتون مبلل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "pizza",
+      "name": {
+        "en": "Greasy pizza box",
+        "ar": "علبة بيتزا عليها دهون"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "ceramic",
+      "name": {
+        "en": "Broken ceramic mug",
+        "ar": "كوب خزفي مكسور"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "drawing",
+      "name": {
+        "en": "Dry plain drawing paper",
+        "ar": "ورق رسم عادي جاف"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "shoebox",
+      "name": {
+        "en": "Dry plain cardboard shoe box",
+        "ar": "علبة أحذية كرتونية جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "tube",
+      "name": {
+        "en": "Dry plain cardboard tube",
+        "ar": "أسطوانة كرتونية جافة"
+      },
+      "current_route": "green",
+      "review_status": "category-derived",
+      "proposed_route": "green",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Keep only for the depicted dry category; verify local signage."
+    },
+    {
+      "id": "receipt",
+      "name": {
+        "en": "Thermal receipt",
+        "ar": "إيصال حراري"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "tissue",
+      "name": {
+        "en": "Used tissue",
+        "ar": "منديل مستخدم"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "coffeecup",
+      "name": {
+        "en": "Coated paper coffee cup",
+        "ar": "كوب قهوة ورقي مطلي"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "detergent",
+      "name": {
+        "en": "Empty plastic detergent bottle",
+        "ar": "عبوة منظف بلاستيكية فارغة"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "cap",
+      "name": {
+        "en": "Loose plastic bottle cap",
+        "ar": "غطاء زجاجة بلاستيكي منفصل"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "foil",
+      "name": {
+        "en": "Aluminium foil",
+        "ar": "ورق ألمنيوم"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "spoon",
+      "name": {
+        "en": "Metal spoon",
+        "ar": "ملعقة معدنية"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "mirror",
+      "name": {
+        "en": "Mirror",
+        "ar": "مرآة"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "drinkingglass",
+      "name": {
+        "en": "Drinking glass",
+        "ar": "كأس زجاجي"
+      },
+      "current_route": "unknown",
+      "review_status": "unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer a bin from omission. Offer current operator/sign check."
+    },
+    {
+      "id": "eggshell",
+      "name": {
+        "en": "Egg shells",
+        "ar": "قشر بيض"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "rice",
+      "name": {
+        "en": "Leftover rice",
+        "ar": "بقايا أرز"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "bread",
+      "name": {
+        "en": "Leftover bread",
+        "ar": "بقايا خبز"
+      },
+      "current_route": "black",
+      "review_status": "category-derived",
+      "proposed_route": "black",
+      "source_ids": [
+        "T23",
+        "QCC1217"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Residual in two-stream reference; separate food collection only if confirmed at address."
+    },
+    {
+      "id": "jeans",
+      "name": {
+        "en": "Old jeans",
+        "ar": "بنطال جينز قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance."
+    },
+    {
+      "id": "charger",
+      "name": {
+        "en": "Old charger",
+        "ar": "شاحن قديم"
+      },
+      "current_route": "special",
+      "review_status": "category-referral",
+      "proposed_route": "special",
+      "source_ids": [
+        "T23",
+        "QCC1224",
+        "RUWAIS21",
+        "FIRE26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": true,
+      "next_action": "Verify designated centre accepts exact item. No claim of current point acceptance. For battery-containing devices, keep out of general waste; use appropriate collection."
+    },
+    {
+      "id": "sofa",
+      "name": {
+        "en": "Unwanted sofa",
+        "ar": "أريكة غير مرغوبة"
+      },
+      "current_route": "bulky",
+      "review_status": "service-referral",
+      "proposed_route": "bulky",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Residential service only, confirm eligibility; do not leave outside before coordination."
+    },
+    {
+      "id": "branches",
+      "name": {
+        "en": "Household garden trimmings",
+        "ar": "مخلفات تقليم حديقة منزلية"
+      },
+      "current_route": "bulky",
+      "review_status": "service-referral",
+      "proposed_route": "bulky",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Residential service only, confirm eligibility; do not leave outside before coordination."
+    },
+    {
+      "id": "juiceWet",
+      "name": {
+        "en": "PET juice bottle containing liquid",
+        "ar": "زجاجة عصير PET فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "sodaWet",
+      "name": {
+        "en": "PET soft-drink bottle containing liquid",
+        "ar": "زجاجة مشروب PET فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "teaWet",
+      "name": {
+        "en": "PET tea bottle containing liquid",
+        "ar": "زجاجة شاي PET فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "canWet",
+      "name": {
+        "en": "Aluminium drink can containing liquid",
+        "ar": "علبة مشروب ألمنيوم فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "jarWet",
+      "name": {
+        "en": "Glass jar with residue",
+        "ar": "مرطبان زجاجي فيه بقايا"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "bottleGlassWet",
+      "name": {
+        "en": "Glass beverage bottle containing liquid",
+        "ar": "زجاجة مشروب زجاجية فيها سائل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "paperWet",
+      "name": {
+        "en": "Wet office paper",
+        "ar": "ورق مكتبي مبلل"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    },
+    {
+      "id": "shoeboxWet",
+      "name": {
+        "en": "Wet cardboard shoe box",
+        "ar": "علبة أحذية كرتونية مبللة"
+      },
+      "current_route": "unknown",
+      "review_status": "condition-unresolved",
+      "proposed_route": "unknown",
+      "source_ids": [
+        "T23"
+      ],
+      "point_verified": false,
+      "rule_eligible_only_under_reference": false,
+      "next_action": "Do not infer black route. For ordinary beverage container, empty beverage and confirm dry condition; other altered states require actual condition check."
+    }
+  ],
+  "new_candidates": [
+    {
+      "id": "hot-charcoal",
+      "name": "Hot barbecue charcoal/ash",
+      "status": "safety-stop",
+      "source_ids": [
+        "FIRE26",
+        "LIWA26"
+      ],
+      "next_action": "Do not place in bin while hot; allow to cool completely. Cold route still requires local guidance.",
+      "point_verified": false
+    },
+    {
+      "id": "cold-ash",
+      "name": "Completely cooled ash",
+      "status": "conditional-check",
+      "source_ids": [
+        "FIRE26"
+      ],
+      "next_action": "Cooling removes the heat warning, not proof of a particular bin.",
+      "point_verified": false
+    },
+    {
+      "id": "powerbank",
+      "name": "Power bank",
+      "status": "safety-referral",
+      "source_ids": [
+        "FIRE26",
+        "QCC1224"
+      ],
+      "next_action": "Keep out of general waste; verify battery collection.",
+      "point_verified": false
+    },
+    {
+      "id": "vape",
+      "name": "Used e-cigarette",
+      "status": "safety-referral",
+      "source_ids": [
+        "FIRE26"
+      ],
+      "next_action": "Keep out of general waste; verify appropriate collection; no dismantling advice.",
+      "point_verified": false
+    },
+    {
+      "id": "gas-canister",
+      "name": "Camping gas canister",
+      "status": "safety-referral",
+      "source_ids": [
+        "FIRE26"
+      ],
+      "next_action": "Keep out of general waste; check specialist handling.",
+      "point_verified": false
+    },
+    {
+      "id": "mattress",
+      "name": "Unwanted mattress",
+      "status": "service-referral",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "next_action": "Request residential collection; coordinate before placing outside.",
+      "point_verified": false
+    },
+    {
+      "id": "carpet",
+      "name": "Unwanted carpet",
+      "status": "service-referral",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "next_action": "Request residential collection; confirm eligibility.",
+      "point_verified": false
+    },
+    {
+      "id": "chair",
+      "name": "Unwanted chair",
+      "status": "service-referral",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "next_action": "Furniture collection under household service conditions.",
+      "point_verified": false
+    },
+    {
+      "id": "fridge",
+      "name": "Unwanted refrigerator",
+      "status": "service-referral",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "next_action": "Ask service about exact appliance and handling; do not dismantle.",
+      "point_verified": false
+    },
+    {
+      "id": "tyre",
+      "name": "Old tyre",
+      "status": "service-exclusion",
+      "source_ids": [
+        "T25",
+        "QCC1224"
+      ],
+      "next_action": "Excluded from household bulky service; rubber design stream is not confirmed tyre acceptance.",
+      "point_verified": false
+    },
+    {
+      "id": "paint-can",
+      "name": "Used paint can",
+      "status": "service-exclusion",
+      "source_ids": [
+        "T25",
+        "QCC1224"
+      ],
+      "next_action": "Excluded from bulky service; ask about household hazardous collection.",
+      "point_verified": false
+    },
+    {
+      "id": "cartridge",
+      "name": "Printer cartridge",
+      "status": "design-standard-lead",
+      "source_ids": [
+        "QCC1224"
+      ],
+      "next_action": "Centre design category; verify actual point acceptance.",
+      "point_verified": false
+    },
+    {
+      "id": "palm-frond",
+      "name": "Household palm frond",
+      "status": "service-referral",
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "next_action": "Household garden collection, not all farm waste.",
+      "point_verified": false
+    }
+  ]
+}

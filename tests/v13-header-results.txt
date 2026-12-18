@@ -1,0 +1,1 @@
+PASS: 32 header checks across both active tabs, both themes, both languages, four widths; fixed LTR header, RTL Arabic content, computed active colors, left alignment, no overflow or JS errors; selection preserved.

@@ -1,0 +1,18 @@
+PASS Plastic rule finds bag and straw exceptions; PET supports; shampoo unknown
+PASS Dry rule finds dry bag and straw
+PASS Glass rule finds safely packed broken glass
+PASS Resin code is not a route: coded bag exception, unspecified label unknown
+PASS Conjunction plastic + PET has no known exceptions
+PASS Contradictory condition yields no supporting items
+PASS Unknown routes never exceptions or supports
+PASS All three routes supported, independent of chosen target
+PASS Rule tightening produces catalog-safe subsets only
+PASS All rule partitions exhaustive and disjoint
+PASS Every automatic contrast shares a verified property and differs in route
+PASS Single item automatic contrast, including non-plastic
+PASS Empty and unknown-only selection safe
+PASS Wet PET is unresolved and excluded by the prepared PET condition
+PASS Weak cross-material comparisons are suppressed
+PASS Variants do not inflate distinct product type counts
+PASS New ambiguous materials remain unknown
+17 test groups passed; 432 two-condition/target partition checks.

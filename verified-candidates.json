@@ -1,0 +1,439 @@
+{
+  "review_date": "2026-12-18",
+  "scope": "Desk-reviewed candidate specification only, not production routing or a verified directory.",
+  "sources": {
+    "T25": {
+      "url": "https://www.tadweer.ae/wp-content/uploads/2025/08/Tadweer-Group-Services-Guide.pdf#page=20",
+      "date": "2025-07",
+      "scope": "Residential collection service, section 7.12, printed p20; screenshot checked",
+      "supports": "Named eligible categories, exclusions, TAMM and coordination"
+    },
+    "AD26": {
+      "url": "https://www.tadweer.ae/media/al-dhafra-mobilisation-awareness-campaign-tajmeee-waste-collection",
+      "date": "2026-11-17",
+      "scope": "Al Dhafra phased rollout announcement",
+      "supports": "Residential bulky and green collection; farm collection separate; no address-level guarantee"
+    },
+    "FIRE26": {
+      "url": "https://www.wam.ae/en/article/c3s4etz-tadweer-launches-%E2%80%98bins-without-fires%E2%80%99-campaign",
+      "date": "2026-12-16",
+      "scope": "WAM report of Tadweer public safety campaign, Abu Dhabi",
+      "supports": "Cool ash completely; separate batteries, vapes and pressurised gas containers from general waste"
+    },
+    "POLICY": {
+      "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/KnowledgeHub/LawsandPolicies/ar/Waste-CollectionSegregationTransfer-and-Tracking-Policy-Ar.pdf#page=4",
+      "scope": "Published policy framework pp6–7; screenshot checked; not a point directory",
+      "supports": "Designated household hazardous collection for batteries and paint/solvent cans; licensed providers for e-waste"
+    },
+    "EAD21": {
+      "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/Waste-managements/Guidelines-Standard-Operating-Procedures/Guideline-of-the-Management-of-Non-Hazardous-Waste-in-Emirate-of-Abu-Dhabi.PDF#page=10",
+      "date": "2021-06-10",
+      "scope": "General recovery guidance, printed p11; screenshot checked",
+      "supports": "Recovery possibilities for cartridges, batteries and paint; not household bin acceptance"
+    },
+    "QCC1224": {
+      "url": "https://jawdah.qcc.abudhabi.ae/en/Registration/QCCServices/Services/STD/ISGL/ISGL-LIST/WM-1224.pdf#page=10",
+      "scope": "Civic amenity design specification section 9; extracted text checked, screenshot unavailable",
+      "supports": "Separate receptacle categories including cartridges, rubber, WEEE and batteries; not current facility acceptance"
+    },
+    "TYRE20": {
+      "url": "https://www.wam.ae/en/article/hszrbafw-tadweer-opens-expanded-used-tyre-recycling",
+      "date": "2020-11-18",
+      "scope": "Historical industrial facility announcement; not a drop-off recommendation",
+      "supports": "Specialist tyre treatment historically documented"
+    },
+    "ESG25": {
+      "url": "https://esg.tadweer.ae/",
+      "date": "2025 reporting year",
+      "scope": "Tadweer sustainability report; treatment facility table",
+      "supports": "Reported tyre recycling plant count 1 in 2024 and 0 in 2025; do not infer closure reason or availability of all other operators"
+    },
+    "RUWAIS21": {
+      "url": "https://aldhannah.ae/-/media/alruwais/newsletters/ruwais-newsletter-9th-dec-2021.ashx#page=3",
+      "date": "2021-12-09",
+      "scope": "Historical community newsletter, screenshot checked",
+      "supports": "Ruwais Park 2 centre and used cooking oil programme announced, not current acceptance"
+    },
+    "LIWA26": {
+      "url": "https://www.wam.ae/en/article/c3ojsv8-tadweer-group-joins-liwa-festival-national-unity",
+      "date": "2026-12-10",
+      "scope": "Festival context only",
+      "supports": "Current seasonal relevance"
+    },
+    "HP": {
+      "url": "https://www.hp.com/emea_middle_east-en/hp-information/recycling/ink-toner.html",
+      "scope": "Manufacturer programme, regional page with US-specific instructions; verify UAE eligibility",
+      "supports": "Brand-specific take-back exists; no UAE pickup promise"
+    },
+    "CONTACT": {
+      "url": "https://www.tadweer.ae/media/al-dhafra-mobilisation-awareness-campaign-tajmeee-waste-collection",
+      "date": "2026-11-17",
+      "scope": "Current Tadweer contact published on official site",
+      "supports": "800 555 contact for service confirmation"
+    }
+  },
+  "candidates": [
+    {
+      "id": "hot-charcoal",
+      "name": {
+        "en": "Hot barbecue charcoal / ash",
+        "ar": "فحم أو رماد شواء ساخن"
+      },
+      "route": "safety_stop",
+      "evidence_status": "explicit_safety",
+      "material_description": "Charcoal / ash",
+      "scenario_condition": "Hot or temperature uncertain",
+      "reason": {
+        "en": "Fire risk remains even when flames are out.",
+        "ar": "قد تبقى الحرارة بعد انطفاء اللهب."
+      },
+      "action": {
+        "en": "Do not put it in a waste bin while hot. Allow it to cool completely; follow local disposal guidance.",
+        "ar": "لا تضعه في حاوية وهو ساخن. اتركه حتى يبرد تماماً واتبع تعليمات التخلص المحلية."
+      },
+      "source_ids": [
+        "FIRE26",
+        "LIWA26"
+      ],
+      "contrast_candidate": "cold-ash",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "cold-ash",
+      "name": {
+        "en": "Completely cooled barbecue ash",
+        "ar": "رماد شواء بارد تماماً"
+      },
+      "route": "needs_checking",
+      "evidence_status": "destination_unresolved",
+      "material_description": "Ash",
+      "scenario_condition": "Confirmed completely cool",
+      "reason": {
+        "en": "Cooling removes the heat-related barrier, not proof of a specific bin.",
+        "ar": "التبريد يعالج خطر الحرارة ولا يثبت وجهة الفرز."
+      },
+      "action": {
+        "en": "Confirm local disposal instructions. Do not assume organic collection or composting.",
+        "ar": "تحقق من تعليمات التخلص المحلية، ولا تفترض قبوله في الحاوية العضوية أو التسميد."
+      },
+      "source_ids": [
+        "FIRE26"
+      ],
+      "contrast_candidate": "hot-charcoal",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "powerbank",
+      "name": {
+        "en": "Used power bank",
+        "ar": "بطارية متنقلة مستعملة"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "explicit_safety",
+      "material_description": "Battery-containing electronic device",
+      "scenario_condition": "Intact, unwanted; damage not assessed",
+      "reason": {
+        "en": "Battery-containing equipment poses fire risks in mixed waste.",
+        "ar": "الأجهزة المحتوية على بطاريات قد تسبب حرائق في النفايات المختلطة."
+      },
+      "action": {
+        "en": "Keep separate from ordinary household bins. Ask for a suitable battery/e-waste collection option. Do not dismantle.",
+        "ar": "افصلها عن الحاويات المنزلية العادية واسأل عن خدمة مناسبة للبطاريات أو الإلكترونيات. لا تفككها."
+      },
+      "source_ids": [
+        "FIRE26",
+        "POLICY",
+        "QCC1224"
+      ],
+      "contrast_candidate": "charger",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "vape",
+      "name": {
+        "en": "Used electronic cigarette",
+        "ar": "سيجارة إلكترونية مستعملة"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "explicit_safety",
+      "material_description": "Battery-containing electronic device",
+      "scenario_condition": "Used; charge and residual contents unknown",
+      "reason": {
+        "en": "Fire risks and residual contents require appropriate handling.",
+        "ar": "البطارية والمحتويات المتبقية تستدعي معاملة مناسبة."
+      },
+      "action": {
+        "en": "Keep out of ordinary household bins; ask for suitable specialist collection. Do not dismantle.",
+        "ar": "لا تضعها في الحاويات المنزلية العادية واسأل عن جمع متخصص مناسب. لا تفككها."
+      },
+      "source_ids": [
+        "FIRE26",
+        "POLICY"
+      ],
+      "contrast_candidate": "powerbank",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "gas-canister",
+      "name": {
+        "en": "Used camping gas canister",
+        "ar": "عبوة غاز تخييم مستعملة"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "explicit_safety",
+      "material_description": "Pressurised gas container",
+      "scenario_condition": "Residual pressure unknown",
+      "reason": {
+        "en": "Metal construction does not override the pressure and fire hazard.",
+        "ar": "كونها معدنية لا يلغي مخاطر الضغط والاشتعال."
+      },
+      "action": {
+        "en": "Keep out of ordinary household bins; consult the supplier or Tadweer about suitable handling. Do not puncture or burn.",
+        "ar": "لا تضعها في الحاويات المنزلية العادية، واستفسر من المورد أو تدوير عن التعامل المناسب. لا تثقبها أو تحرقها."
+      },
+      "source_ids": [
+        "FIRE26"
+      ],
+      "contrast_candidate": "can",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "mattress",
+      "name": {
+        "en": "Unwanted household mattress",
+        "ar": "مرتبة سرير منزلية غير مرغوبة"
+      },
+      "route": "bulky_collection_request",
+      "evidence_status": "explicit_service_item",
+      "material_description": "Composite textiles / foam / possible springs",
+      "scenario_condition": "Unwanted household mattress",
+      "reason": {
+        "en": "Mattresses are explicitly included in the residential removal service.",
+        "ar": "المراتب مذكورة صراحة ضمن خدمة الجمع المنزلية."
+      },
+      "action": {
+        "en": "Request collection via TAMM and coordinate before placing it outside. Confirm address eligibility.",
+        "ar": "اطلب الجمع عبر تم ونسق قبل إخراجها. تحقق من أهلية العنوان."
+      },
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "contrast_candidate": "tyre",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "carpet",
+      "name": {
+        "en": "Unwanted household carpet",
+        "ar": "سجادة منزلية غير مرغوبة"
+      },
+      "route": "bulky_collection_request",
+      "evidence_status": "explicit_service_item",
+      "material_description": "Textile composite; backing varies",
+      "scenario_condition": "Unwanted household carpet",
+      "reason": {
+        "en": "Carpets are explicitly included in the residential removal service.",
+        "ar": "السجاد مذكور صراحة ضمن خدمة الجمع المنزلية."
+      },
+      "action": {
+        "en": "Request collection via TAMM and coordinate before placing it outside.",
+        "ar": "اطلب الجمع عبر تم ونسق قبل إخراجها."
+      },
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "contrast_candidate": "mattress",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "chair",
+      "name": {
+        "en": "Unwanted household chair",
+        "ar": "كرسي منزلي غير مرغوب"
+      },
+      "route": "bulky_collection_request",
+      "evidence_status": "service_category",
+      "material_description": "Furniture; materials vary",
+      "scenario_condition": "Unwanted household furniture",
+      "reason": {
+        "en": "Household furniture is a named service category.",
+        "ar": "الأثاث المنزلي فئة مذكورة في الخدمة."
+      },
+      "action": {
+        "en": "Request collection via TAMM and confirm eligibility before placing it outside.",
+        "ar": "اطلب الجمع عبر تم وتحقق من الأهلية قبل إخراجه."
+      },
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "contrast_candidate": "tyre",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "fridge",
+      "name": {
+        "en": "Unwanted household refrigerator",
+        "ar": "ثلاجة منزلية غير مرغوبة"
+      },
+      "route": "bulky_collection_request",
+      "evidence_status": "service_category_conditional",
+      "material_description": "Electrical appliance; refrigerant circuit",
+      "scenario_condition": "Intact; exact model and condition unknown",
+      "reason": {
+        "en": "Electrical appliances are a service category; exact refrigerator handling is not established.",
+        "ar": "الأجهزة الكهربائية ضمن الخدمة لكن التعامل مع الثلاجة بعينها يحتاج تأكيداً."
+      },
+      "action": {
+        "en": "Ask collection operator to confirm appliance acceptance and handling. Do not dismantle or damage refrigerant circuit.",
+        "ar": "تأكد من قبول الجهاز وطريقة جمعه لدى المشغل. لا تفككه أو تتلف دائرة التبريد."
+      },
+      "source_ids": [
+        "T25",
+        "AD26",
+        "POLICY"
+      ],
+      "contrast_candidate": "chair",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "tyre",
+      "name": {
+        "en": "Used vehicle tyre",
+        "ar": "إطار مركبة مستعمل"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "explicit_service_exclusion",
+      "material_description": "Rubber composite; reinforcement varies",
+      "scenario_condition": "Used tyre",
+      "reason": {
+        "en": "Explicitly excluded from residential bulky pickup; historical treatment does not prove current public acceptance.",
+        "ar": "مستثنى صراحة من جمع المخلفات المنزلية الكبيرة؛ وجود معالجة سابقة لا يثبت القبول الحالي."
+      },
+      "action": {
+        "en": "Ask a tyre service provider or Tadweer about an authorised route. Do not use bulky pickup or assume a public drop-off.",
+        "ar": "اسأل مركز خدمة الإطارات أو تدوير عن مسار معتمد. لا تستخدم خدمة الجمع الكبير أو تفترض قبول نقطة عامة."
+      },
+      "source_ids": [
+        "T25",
+        "TYRE20",
+        "ESG25",
+        "QCC1224"
+      ],
+      "contrast_candidate": "chair",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "paint-can",
+      "name": {
+        "en": "Used paint can with residue",
+        "ar": "عبوة دهان مستعملة بها بقايا"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "explicit_service_exclusion_and_policy",
+      "material_description": "Metal or plastic container with paint residue",
+      "scenario_condition": "Residual paint present",
+      "reason": {
+        "en": "Paint cans are excluded from bulky pickup; policy identifies paint/solvent cans for separate hazardous collection.",
+        "ar": "عبوات الدهان مستثناة من الجمع الكبير، والسياسة تحدد لها جمعاً منفصلاً للمخلفات الخطرة."
+      },
+      "action": {
+        "en": "Ask for a designated household hazardous collection option; do not empty into drains or ordinary bins.",
+        "ar": "استفسر عن جمع المخلفات المنزلية الخطرة؛ لا تفرغ البقايا في المصارف أو الحاويات العادية."
+      },
+      "source_ids": [
+        "T25",
+        "POLICY"
+      ],
+      "contrast_candidate": "can",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "cartridge",
+      "name": {
+        "en": "Used printer cartridge",
+        "ar": "خرطوشة طابعة مستعملة"
+      },
+      "route": "specialist_referral",
+      "evidence_status": "design_and_recovery_lead",
+      "material_description": "Mixed plastic, metal and ink/toner",
+      "scenario_condition": "Used; brand and type unknown",
+      "reason": {
+        "en": "A separate cartridge stream is included in design guidance; standard mixed-bin acceptance is not established.",
+        "ar": "خراطيش الطابعات فئة منفصلة في مواصفات المراكز؛ قبولها في الحاوية المختلطة غير مثبت."
+      },
+      "action": {
+        "en": "Ask the manufacturer about eligible UAE take-back or confirm a specialist collection point. Do not assume a free local pickup.",
+        "ar": "اسأل الشركة المصنعة عن برنامج إرجاع متاح في الإمارات أو تحقق من نقطة جمع متخصصة. لا تفترض توفر جمع مجاني محلي."
+      },
+      "source_ids": [
+        "EAD21",
+        "QCC1224",
+        "HP"
+      ],
+      "contrast_candidate": "detergent",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    },
+    {
+      "id": "palm-frond",
+      "name": {
+        "en": "Household garden palm frond",
+        "ar": "سعف نخيل من حديقة منزلية"
+      },
+      "route": "green_waste_collection_request",
+      "evidence_status": "explicit_service_item",
+      "material_description": "Plant material",
+      "scenario_condition": "Household garden waste; not farm waste",
+      "reason": {
+        "en": "Household palm fronds are explicitly included in green waste collection.",
+        "ar": "سعف النخيل المنزلي مذكور صراحة ضمن جمع المخلفات الخضراء."
+      },
+      "action": {
+        "en": "Request household green waste collection via TAMM; confirm eligibility and coordination. Farm waste uses separate arrangements.",
+        "ar": "اطلب جمع المخلفات الخضراء المنزلية عبر تم وتأكد من الأهلية والتنسيق. مخلفات المزارع لها ترتيبات منفصلة."
+      },
+      "source_ids": [
+        "T25",
+        "AD26"
+      ],
+      "contrast_candidate": "banana",
+      "point_verified": false,
+      "ordinary_bin_assignment": null,
+      "include_in_ordinary_bin_rule_labels": false
+    }
+  ],
+  "implementation_constraints": [
+    "Safety stop before comparisons. No automatic claim that cold ash has a confirmed destination.",
+    "Do not conflate a specialist referral or unconfirmed route with an ordinary-bin rejection label unless explicit exclusion evidence is represented separately.",
+    "Bulky collection is a request, not confirmation of booking or household eligibility.",
+    "All site-specific acceptance remains unverified; never infer current availability from a design standard or historic announcement.",
+    "Contrast candidates are teaching leads, not certified controlled counterexamples.",
+    "Hot charcoal and cold ash can share an interface family only if actual substance and temperature are separately represented; no forced binary state."
+  ]
+}

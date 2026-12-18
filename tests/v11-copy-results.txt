@@ -1,0 +1,1 @@
+PASS: exact EN and AR hero copy, sorting, tab switching, selection persistence, four Arabic viewport widths, no JavaScript errors. External fonts blocked.

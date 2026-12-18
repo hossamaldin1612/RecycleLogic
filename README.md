@@ -1,28 +1,40 @@
-# RecycleLogic 6 — Find the exception before the next mistake
+# RecycleLogic — V13 branding candidate
 
-Tatweer Hackathon / Environment. Offline, bilingual prototype. This is not an official Tadweer product or a live directory.
+A two-workflow static website: Smart Sorting and Explore Rules. Download/open `index.html` directly; no server needed. External fonts are optional; fallback fonts work offline. To edit, use data.js, engine.js, app.js, art.js and style.css, then `python build.py` to regenerate the self-contained page. Publish the root index.html to the existing GitHub Pages repository only after review.
 
-## Run
-Open `index.html` in a normal browser or publish it with GitHub Pages. The entire interface, vector drawings, catalog and logic are embedded. No login, API, internet connection or server is needed. If a chat/file preview blocks JavaScript, download and open in a normal browser instead. To rebuild: `python build.py`.
+## Scope and changes
+68 selectable objects / 79 defined scenarios, 11 reversible state controls. 13 additions desk-reviewed in `verified-candidates.json`, with source URLs and boundaries. No point-level acceptance verified. Advisory handling and collection requests remain outside ordinary-bin rule truth labels. Safety banner for hot, pressurised, battery and paint items. Explicit distinction between uncertainty and rejection. Per-item reasons, next steps where available, and expandable evidence. Improved original illustrations and distinct new vector artwork; existing art not fully redesigned. Search aliases, undo, short skippable inline guide, saved language/theme. No separate library, quiz, map or account.
 
-## User flow
-1. **Sort my waste**: select any illustrated item. Routes appear immediately; no quiz. The engine searches documented opposite-route examples that share an explicit attribute. A short contrast appears when a match exists.
-2. **Check a rule**: from the contrast, or the separate tab, test a proposed shortcut (e.g. plastic → green). Choose one or two conditions and one of three destinations. The engine enumerates matching examples, counterexamples, unknown routes, unknown attributes and nonmatching cases. A suggested more specific condition is evaluated against the same catalog, not presented as a new official rule. Summary counts group repeated product variants by manually assigned family; the full scenario list remains visible.
+Basket ranking prioritises pairs from the selection, uses a combination of feature matches and manually specified evidence-grounded relationships, and deduplicates by lesson within the current result. New advisory contrasts cover bulky exclusions, pressurised containers and garden vs food waste. Rule repair evaluates bounded added conditions and disjunctions of dry categories; it accounts separately for retained, excluded, uncertain and remaining exceptions. The best packaging example retains 12/12 known positives versus 4/12 in V6+, within the catalog only. Not a guarantee of local acceptance or generalization. The composite repair is displayed with its audit; it is not an editable general logical expression builder.
 
-## What differs from a normal lookup
-A standard lookup answers a particular item. RecycleLogic tests a generalized statement and returns concrete counterexamples, with automatic relevant contrasts from a selected item. The contrast ranking is a transparent hand-designed heuristic, not a calibrated model of error risk. It suppresses weak comparisons based only on packaging or dryness and does not compare unrelated materials simply because both are packages. No diagnosis of user beliefs. No global novelty claim: comparison research, myth guides and rule-based disposal apps already exist.
-
-## Evidence and scope
-- [Tadweer public guidance, 22 May 2023](https://www.aard.gov.ae/Media-Centre/News/22-05-2023-4): dry paper/cardboard, PET bottles, aluminium cans and glass; black bin for bags, straws, food waste, safely packed broken glass; designated centres for textiles, electronics, expired medicines and household hazardous waste. Cases are concrete examples of categories, not individual items verified by the operator. Follow current signs; some scenarios are deliberately unresolved. Specialist items require current confirmation.
-- [Al Dhafra rollout, 17 Nov 2026](https://www.tadweer.ae/media/al-dhafra-mobilisation-awareness-campaign-tajmeee-waste-collection): local connection, not a new item-level acceptance table.
-- [Household plastic disposal (2026)](https://doi.org/10.1080/23251042.2026.2627447): qualitative evidence of informal shortcuts and confusion, not local prevalence.
-- [Recycle Right](https://doi.org/10.1007/s11747-024-01058-1): information that challenges prior beliefs can improve sorting decisions; not evidence for this particular software.
-- [Adapting Examples to Students’ Misconceptions (2024)](https://aclanthology.org/2024.acl-long.718/): computational selection of teaching examples; different application domain.
-- [Similarity Matters (2019)](https://doi.org/10.1037/bul0000209): category learning via contrasting examples, with context-dependent effects.
-- [EarthSort](https://apps.apple.com/us/app/earthsort/id6738396090?platform=ipad), [Sort My Trash](https://play.google.com/store/apps/details?id=io.nitrix.sortmytrash), [WM recycling guidance](https://www.wm.com/us/en/recycle-right/recycling-101): prior art for local lookup and rule guidance. No exhaustive market or patent clearance.
-
-## Technical design
-`data.js` has 39 defined item scenarios including variants, not a representative sample of household waste. Only Tadweer routes are used; other fields inherited from earlier versions are not active. `engine.js` uses three-valued predicates (true/false/unknown), exhaustive partitioning and catalog-based rule narrowing. Route labels are separate from product features. Counts describe this catalog only. Unknown data is never treated as an exception. A lack of counterexamples does not establish universal validity. `art.js` contains local SVG illustrations. `app.js` handles state and localization.
+## Limitations
+Current sources are a desk-reviewed archive; live collection acceptance remains unverified. No actual human learning study or measured environmental impact. No automatic organic-bin selection, component routing or general typo correction; no cross-selection memory for lessons. The guide is a short contextual walkthrough, not yet a highlighted interactive tutorial. Some object drawings share templates, and source text and Arabic require human editorial review. No claim of new field research this turn. This is a local candidate, not published to GitHub.
 
 ## Tests
-`node tests/engine.test.js` runs 17 test groups, including 432 condition/route combinations. `python tests/browser_smoke.py` exercises the inline HTML in Chromium with Playwright. Container policy blocks file:// navigation, so browser tests use set_content. No JavaScript errors were observed in tested paths. Version 6 adds seven scenarios, including four deliberately unresolved cases (wet PET, wet cardboard, greasy pizza box, broken ceramic); no rule is inferred for these from source silence. The PET condition explicitly requires dryness. Human testing and live hosting are not completed. No measured waste diversion or learning gain is claimed.
+`node baseline/tests/engine.test.js` (archived V6 baseline); `node tests/refined.test.js` (current engine); `python tests/refined_browser.py` (Chromium with Playwright; requires `/usr/bin/chromium`). Older V6+ tests and screenshots retained for provenance, not applicable to the updated object counts/controls. New tests results and screenshots in tests/. External fonts deliberately blocked in browser test. No Safari or Firefox verification. See TESTING.md.
+
+UI refinement: selected objects retain both condition choices in the picker as well as the sorting result. Switch in either place without deselecting or re-adding. Both navigation tabs sit within the green header; on narrow screens they form a second row. No scientific data or engine changes in this revision.
+
+Header refinement: tabs sit next to the logo; header order stays fixed when language changes, and active tab colors follow the selected theme.
+
+Desktop sorting uses two independently scrolling panels sized to the available viewport. Search, filters and expansion controls remain outside the scrolling item grid. Result headings remain visible while browsing results. Mobile uses natural document scrolling.
+
+### V9 — bilingual copy review
+Revised visible Arabic and English copy in both tools, the three-step guide, object names, condition labels, collection and safety explanations, comparisons and rule-correction results. Arabic uses simple Modern Standard Arabic; colloquial search aliases remain available. No changes to item routes, rule predicates or source URLs. This is an editorial review, not a new scientific validation.
+
+### V10 — product copy
+Clear bilingual introduction to both workflows, shorter navigation and action labels, consistent onboarding and a more helpful empty state. No changes to data, illustrations, routing or logic.
+
+### V11 copy update
+Only the sorting hero title and subtitle were changed in both languages. The data, engine, artwork and stylesheet are unchanged.
+
+### V12 — final technical and evidence review
+- Corrected exported session version and comparison selection. The export is a local snapshot, not telemetry.
+- Expanded bilingual source links and distinguished research evidence from project outcomes. Added the published 800 555 service contact to relevant item details.
+- Clarified the audit label for advisory routes and reinforced safety guidance for battery-containing electronics.
+- No changes to route labels, rule engine, item counts, layout, branding or colour palette. The logo is pending.
+- See `EVIDENCE.md` for a compact evidence map and `tests/v12-*` for current results. Human testing and publication are separate steps.
+
+### V13 — participant branding
+- Added the participant-designed two-arrow mark, in exact ivory and green brand colours, to the header and favicon. Original shape retained; transparent margin trimmed. PNG assets in `assets/`; build embeds header and favicon inline so the HTML remains self-contained.
+- Session export identifies V13. No changes to data, routing, workflow or engine.

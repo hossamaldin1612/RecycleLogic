@@ -1,0 +1,15 @@
+PASS 79 distinct scenarios, 68 selectable objects, 11 actual-state controls
+PASS Original 39 routes preserved except documented medicine correction
+PASS All 13 additions remain advisory and not ordinary-bin rule labels
+PASS Safety and service boundaries
+PASS State controls are reversible and do not guess ordinary-bin route
+PASS 432 rule audits partition all 79 scenarios without overlap
+  repair candidates checked 92
+PASS Every repair accounts for known, excluded and unknown examples
+PASS Packaging repair retains all 12 matching cases without hiding known exceptions
+PASS Unknown condition is not a resolved exception
+PASS Evidence repair excludes unsupported materials and wet states
+  sessions: 3149 with comparison: 2849
+PASS All valid singleton/pair sessions preserve selections and prioritise selected pairs
+PASS New local advisory comparisons are sourced and do not turn unknown into rejection
+12 test groups passed. Catalog-scoped, not a human learning or local acceptance test.

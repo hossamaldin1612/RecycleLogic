@@ -1,0 +1,16 @@
+PASS Original 39 scenarios preserved, only medicine routing changed deliberately
+PASS 56 visual objects, 66 scenarios, 10 reversible condition pairs
+PASS No silent unknown-to-black or unknown-to-green classification
+PASS Rule audit all ordered predicate pairs and three routes, exhaustive disjoint
+PASS All suggested repairs retain positives and report all excluded positives
+PASS Packaging rule explicitly records excluded valid examples
+PASS Food, dry, plastic, glass, electronics, textile rule regressions
+PASS No new false counterexamples for uncertain and service routes
+  2201 valid singleton/two-scenario selections
+PASS Selected pair priority, no duplicate comparison pairs, correct semantics for every candidate
+PASS Default bottle comparison prioritises condition over historical bag
+PASS Both selected bottle and bag are preferred over external pairs
+PASS Known same-principle example available without false contrast
+PASS Empty, unsupported and service states safe
+{"oldSingle":11,"newSingle":23,"oldPair":363,"newPair":621,"eligible":18,"oldBoth":9,"newBoth":18}
+13 test groups passed; 432 rule-partition checks.
