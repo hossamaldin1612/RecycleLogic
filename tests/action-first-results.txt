@@ -1,0 +1,47 @@
+=== action-engine ===
+PASS 79 distinct scenarios, 68 selectable objects, 11 actual-state controls
+PASS Original 39 routes preserved except documented medicine correction
+PASS All 13 additions remain advisory and not ordinary-bin rule labels
+PASS Safety and service boundaries
+PASS State controls are reversible and do not guess ordinary-bin route
+PASS 432 rule audits partition all 79 scenarios without overlap
+  repair candidates checked 92
+PASS Every repair accounts for known, excluded and unknown examples
+PASS Packaging repair retains all 12 matching cases without hiding known exceptions
+PASS Unknown condition is not a resolved exception
+PASS Evidence repair excludes unsupported materials and wet states
+  sessions: 3149 with comparison: 2849
+PASS All valid singleton/pair sessions preserve selections and prioritise selected pairs
+PASS New local advisory comparisons are sourced and do not turn unknown into rejection
+12 test groups passed. Catalog-scoped, not a human learning or local acceptance test.
+
+=== action-language ===
+PASS: all 79 names, explanations and available actions in both languages; item metadata, routes, attributes, state groups and predicate semantics identical to V8.
+
+=== action-first-results ===
+PASS en/light/1280px: all 79 scenarios action-first, correct group, sources, contacts and no horizontal overflow.
+PASS en/dark/320px: all 79 scenarios action-first, correct group, sources, contacts and no horizontal overflow.
+PASS ar/light/390px: all 79 scenarios action-first, correct group, sources, contacts and no horizontal overflow.
+PASS ar/dark/390px: all 79 scenarios action-first, correct group, sources, contacts and no horizontal overflow.
+PASS actual pointer workflows, condition changes, evidence disclosure, Arabic dark mobile and rule repair; no JS errors. All external requests blocked.
+
+=== action-old-results ===
+PASS en light 1280px: all 27 formerly unknown cases show a specific action, evidence and appropriate group.
+PASS ar dark 390px: all 27 formerly unknown cases show a specific action, evidence and appropriate group.
+PASS rule repair remains accessible; no JavaScript errors.
+
+=== action-workflows ===
+PASS: two tabs; guide/replay; rich decision; reversible conditions; undo; gas safety; charcoal safety; rule repair; selection persists; Arabic aliases; dark RTL; four widths; JSON export; no JavaScript errors. External fonts blocked; no live-point verification.
+
+=== action-regression ===
+PASS: all 16 comparison exports match the current carousel selection, including wrap-around.
+PASS: combined sorting snapshot and completed rule audit export.
+PASS: cleared sorting snapshot has no stale comparison.
+PASS: bilingual battery-device warnings, unresolved-item contacts and research references.
+PASS: no JavaScript errors in V14 regression checks. External fonts blocked.
+
+=== action-header ===
+PASS: 32 header checks across both active tabs, both themes, both languages, four widths; fixed LTR header, RTL Arabic content, computed active colors, left alignment, no overflow or JS errors; selection preserved.
+
+=== action-scroll ===
+PASS: 20 language/theme/viewport combinations, independent mouse wheel and keyboard scrolling, stationary search/expansion controls, mobile page flow, no JS errors.

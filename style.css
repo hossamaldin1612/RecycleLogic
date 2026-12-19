@@ -93,3 +93,31 @@ header .logo img{display:block;width:100%;height:100%;object-fit:contain;}
 
 /* V14 practical guidance: conditional, not new bin identities. */
 .group.prepare .group-title,.group.alternative .group-title{background:var(--steel-soft);color:var(--steel-ink)}.group.fallback .group-title{background:var(--soft);color:var(--ink)}.mini-route.prepare,.mini-route.alternative,.prepare-label,.alternative-label{color:var(--steel-ink);font-weight:700}.mini-route.fallback,.fallback-label{color:var(--muted);font-weight:700}.practical-link{font-size:12px;margin:7px 0}.practical-link a{color:var(--green);font-weight:650;overflow-wrap:anywhere}html[data-theme=dark] .practical-link a{color:#c0dfb9}
+
+/* V14 action-first refinement: neutral guidance surface, not a destination colour. */
+.action-first{margin:7px 0 9px;padding:9px 10px;border:1px solid var(--steel-line);border-inline-start:3px solid var(--steel-ink);border-radius:8px;background:var(--steel-soft);color:var(--ink);font-weight:400;min-width:0;overflow-wrap:anywhere;}
+.action-first .decision-action{margin:0;font-size:13px;line-height:1.55;font-weight:550;}
+.action-first .action-label{display:block;font-size:11px;line-height:1.4;font-weight:750;color:var(--steel-ink);margin-bottom:3px;}
+.action-first .decision-meta{margin:6px 0 0;color:var(--ink);font-size:11px;font-weight:500;}
+.action-links{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:7px;font-size:12px;line-height:1.5;}
+.action-links a{color:var(--steel-ink);font-weight:650;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere;}
+.action-links .practical-link{margin:0;font-size:inherit;}
+.action-links .practical-link a{color:var(--steel-ink);}
+html[data-theme=dark] .action-links a,html[data-theme=dark] .action-links .practical-link a{color:#d5e4f4;}
+.action-first + .decision-why,.action-first + .decision-meta{margin-top:7px;}
+@media(max-width:600px){.action-first{padding:8px;}.action-first .decision-action{font-size:13px;}}
+
+/* On phones let the actionable text use the full card width; icon and title stay together. */
+.result-item-title{display:block;}
+@media(max-width:600px){
+ .group .row{display:grid;grid-template-columns:42px minmax(0,1fr) 24px;column-gap:8px;row-gap:6px;align-items:start;}
+ .group .row>svg{grid-column:1;grid-row:1;width:42px;height:48px;}
+ .group .row>.name{display:contents;}
+ .group .row .result-item-title{grid-column:2;grid-row:1;align-self:center;min-width:0;}
+ .group .row>.remove{grid-column:3;grid-row:1;align-self:center;padding:2px 4px;}
+ .group .row .name>:not(.result-item-title){grid-column:1/-1;min-width:0;}
+ .group .row .action-first{margin:0 0 2px;}
+ .group .row .decision-why,.group .row .decision-meta,.group .row .item-evidence{margin-block:0;}
+ .group .row .action-first .decision-meta{margin-top:6px;}
+ .group .row .condition-control{margin-top:2px;}
+}

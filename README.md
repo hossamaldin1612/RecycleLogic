@@ -38,7 +38,7 @@ RecycleLogic is designed for residents, campers and visitors, complementing exis
 
 Select illustrated waste items, change their actual condition, and receive grouped recommendations with reasons, preparation steps, safety guidance, comparisons and source details. V14 supplies 11 preparation actions, 11 conditional alternative collection options and 5 conditional residual-waste fallbacks for previously unresolved scenarios.
 
-![Smart Sorting screenshot from V14](tests/v14-sort.png)
+![Smart Sorting after the V14 action-first refinement](tests/action-first-desktop.png)
 
 ### Explore Rules — the distinctive contribution
 
@@ -53,6 +53,8 @@ The combination of user-selectable rule testing, explicit uncertainty and audita
 ## Evidence from real users
 
 Six family members participated; two tested the working core and returned after improvements. Tester 1's initial difficulty led to clearer onboarding and help; Tester 2's suggestion led to dark mode. Both returning participants reported benefits from the changes. Four additional participants reported learning something new and reconsidering a prior assumption. Their feedback also identified faster access to common items, concise next steps and more precise local data as priorities.
+
+**Final-day action-first refinement:** in response to feedback from Testers 2, 4 and 5, all 79 scenarios now display the next step immediately after the item name, with relevant service links and contact information visible before the explanation. Mobile cards use the full available width for the recommendation. Source details remain expandable. This presentation update was technically tested; no additional user retest or measured learning gain is claimed.
 
 These are qualitative, self-reported outcomes from a small convenience sample, not a controlled learning study or representative Al Dhafra survey. [Full user testing evidence](RecycleLogic_User_Testing_and_Iterative_Development.pdf).
 
@@ -91,6 +93,7 @@ Optional browser tests (Python Playwright and Chromium required; scripts expect 
 python tests/v14_actions.py
 python tests/v14_regression.py
 python tests/v14_workflows.py
+python tests/action_first.py
 ```
 
 See [TESTING.md](TESTING.md) for detailed records. Archived tests and screenshots describe earlier revisions and are retained for provenance.

@@ -41,3 +41,9 @@ See tests/v11-engine-results.txt and tests/v11-copy-results.txt. Previous screen
 - `python tests/v14_regression.py`: 16 comparison exports, rule snapshot, cleared state, electronics warnings and evidence links passed.
 - `python tests/v14_workflows.py`: onboarding, selection, reversible state controls, undo, safety, rule repair, Arabic search, dark mode, four viewport widths and actual JSON download passed.
 - Test reports are in `tests/v14-*-results.txt`. Prior scripts/reports are historical; their UI labels and version assertions may differ. No physical-device, individual-provider, field acceptance or human impact verification was performed.
+
+### V14 action-first refinement — 19 December 2026
+- Feedback from Testers 2, 4 and 5 requested more prominent next steps and contact information. The presentation now puts the full action before explanations; service links are visible and sources remain expandable. The mobile result cards give recommendations the full available card width.
+- Data, route assignments, source records, rule engine, repair logic and exported session version are unchanged. Existing practical actions are preserved verbatim; previously implicit actions are expressed explicitly from the existing guidance.
+- `python tests/action_first.py`: 316 scenario checks (79 scenarios in each of four English/Arabic, light/dark and viewport configurations), including action order, route group, source disclosure, required contact links and horizontal overflow. Also passed pointer-driven workflow, condition change, evidence disclosure and bilingual packaging repair.
+- Re-ran engine and language tests, V14 action/workflow/export regression tests, 32 header checks and 20 scrolling combinations. See `tests/action-first-results.txt`. No external service, physical-device, Safari or fresh user retest was performed.
