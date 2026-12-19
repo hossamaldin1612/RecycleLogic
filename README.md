@@ -11,6 +11,8 @@
 
 ---
 
+> **For judges:** [JUDGES.md — working MVP evidence, data-flow diagram, technical notes, reproducible tests, novelty and live/reference-data disclosure](JUDGES.md).
+
 ## Quick start — try the MVP in about one minute
 
 Open the [live demo](https://hossamaldin1612.github.io/RecycleLogic/). No installation or sign-in is required. Use English for the examples below; the same workflows are available in Arabic.
@@ -26,7 +28,7 @@ Optional: switch to Arabic or dark mode using the header controls. Current local
 
 Waste disposal decisions depend on material, condition, contamination and local service rules. An Abu Dhabi Emirate study of 950 residents reported that 36.9% did not know which materials could be recycled and 13.9% did not know how to recycle. These figures are emirate-wide, not Al Dhafra-only statistics ([study](https://doi.org/10.1080/23251042.2026.2721636)).
 
-On 19 December 2026, Liwa Adventure Tours & Safari L.L.C. reported firsthand observations of discarded plastic bottles, food packaging and other waste in the desert, especially following Liwa Festival. It expressed willingness to support RecycleLogic and explore collaboration. This directly establishes a relevant local concern and a potential channel for responsible-disposal education, not an implemented field partnership or proof that sorting errors cause littering.
+On 19 December 2026, Liwa Adventure Tours & Safari L.L.C. reported firsthand observations of discarded plastic bottles, food packaging and other waste in the desert, especially following Liwa Festival. It expressed willingness to support RecycleLogic and explore collaboration. This directly establishes a relevant local concern and a potential channel for responsible-disposal education, not an implemented field partnership or proof that sorting errors cause littering. Under the final-day partnership clarification, this correspondence alone is not claimed as qualifying partnership proof.
 
 RecycleLogic is designed for residents, campers and visitors, complementing existing collection infrastructure by addressing the knowledge and decision-making part of responsible disposal.
 
@@ -108,9 +110,10 @@ A proposed four-week Liwa pilot would verify local routes with the operator, est
 
 | File | Purpose |
 |---|---|
+| [Judges’ guide](JUDGES.md) | Working MVP proof, data flow, technical notes, novelty and live/reference-data disclosure |
 | [Final Project Report](RecycleLogic_Project_Report_Final.pdf) | Problem, innovation, implementation, evaluation and feasibility |
 | [User Testing & Iterative Development](RecycleLogic_User_Testing_and_Iterative_Development.pdf) | Anonymized feedback, changes and retesting |
-| [Local Partnership Evidence](RecycleLogic_Local_Partnership_Evidence.pdf) | Local consultation and written expression of support |
+| [Local consultation evidence](RecycleLogic_Local_Partnership_Evidence.pdf) | Local insights and written expression of support; not claimed as qualifying partnership proof by itself |
 | [SOURCES.md](SOURCES.md) | Annotated source register and V14 case-to-source index |
 | [TESTING.md](TESTING.md) / [tests](tests/) | Technical tests and records |
 | [ACTION-REVIEW.json](ACTION-REVIEW.json) | All 27 practical actions with source IDs |
