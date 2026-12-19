@@ -1,0 +1,3 @@
+PASS en light 1280px: all 27 formerly unknown cases show a specific action, evidence and appropriate group.
+PASS ar dark 390px: all 27 formerly unknown cases show a specific action, evidence and appropriate group.
+PASS rule repair remains accessible; no JavaScript errors.

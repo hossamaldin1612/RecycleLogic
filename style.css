@@ -90,3 +90,6 @@ html[data-theme=dark] body header .tabs .tab.active {background:#28282B!importan
 /* V13: original participant logo, inline PNG for offline use. */
 header .logo{background:transparent;color:inherit;box-shadow:none;flex:none;}
 header .logo img{display:block;width:100%;height:100%;object-fit:contain;}
+
+/* V14 practical guidance: conditional, not new bin identities. */
+.group.prepare .group-title,.group.alternative .group-title{background:var(--steel-soft);color:var(--steel-ink)}.group.fallback .group-title{background:var(--soft);color:var(--ink)}.mini-route.prepare,.mini-route.alternative,.prepare-label,.alternative-label{color:var(--steel-ink);font-weight:700}.mini-route.fallback,.fallback-label{color:var(--muted);font-weight:700}.practical-link{font-size:12px;margin:7px 0}.practical-link a{color:var(--green);font-weight:650;overflow-wrap:anywhere}html[data-theme=dark] .practical-link a{color:#c0dfb9}

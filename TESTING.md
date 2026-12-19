@@ -34,3 +34,10 @@ See tests/v11-engine-results.txt and tests/v11-copy-results.txt. Previous screen
 ### V13 branding candidate
 - Re-ran 12 engine test groups, 32 responsive header checks, and regression checks including 16 comparison exports; all passed in Chromium with external fonts blocked.
 - Confirmed the original participant logo loads with external requests blocked and the favicon is embedded as a data URI. Direct file:// navigation was blocked by the test environment; the browser checks used set_content. No changes to data or engine. Not tested on a physical phone or Safari.
+
+### V14 actionable sorting candidate
+- `node tests/refined.test.js` and `node tests/language-review.test.js` passed: 12 groups, 432 audit partitions, 92 repair candidates, 3,149 single/pair sessions, unchanged public-bin labels, attributes and predicates.
+- `python tests/v14_actions.py`: all 27 previously unresolved cases tested individually in English/light desktop (1280 px) and Arabic/dark mobile viewport (390 px), 54 checks total. Each displays a specific action and supporting sources; alternative cases offer external links. No horizontal document overflow or JavaScript errors in tested paths.
+- `python tests/v14_regression.py`: 16 comparison exports, rule snapshot, cleared state, electronics warnings and evidence links passed.
+- `python tests/v14_workflows.py`: onboarding, selection, reversible state controls, undo, safety, rule repair, Arabic search, dark mode, four viewport widths and actual JSON download passed.
+- Test reports are in `tests/v14-*-results.txt`. Prior scripts/reports are historical; their UI labels and version assertions may differ. No physical-device, individual-provider, field acceptance or human impact verification was performed.

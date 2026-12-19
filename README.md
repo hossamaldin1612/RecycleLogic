@@ -1,4 +1,4 @@
-# RecycleLogic — V13 branding candidate
+# RecycleLogic — V14 actionable sorting candidate
 
 A two-workflow static website: Smart Sorting and Explore Rules. Download/open `index.html` directly; no server needed. External fonts are optional; fallback fonts work offline. To edit, use data.js, engine.js, app.js, art.js and style.css, then `python build.py` to regenerate the self-contained page. Publish the root index.html to the existing GitHub Pages repository only after review.
 
@@ -11,7 +11,7 @@ Basket ranking prioritises pairs from the selection, uses a combination of featu
 Current sources are a desk-reviewed archive; live collection acceptance remains unverified. No actual human learning study or measured environmental impact. No automatic organic-bin selection, component routing or general typo correction; no cross-selection memory for lessons. The guide is a short contextual walkthrough, not yet a highlighted interactive tutorial. Some object drawings share templates, and source text and Arabic require human editorial review. No claim of new field research this turn. This is a local candidate, not published to GitHub.
 
 ## Tests
-`node baseline/tests/engine.test.js` (archived V6 baseline); `node tests/refined.test.js` (current engine); `python tests/refined_browser.py` (Chromium with Playwright; requires `/usr/bin/chromium`). Older V6+ tests and screenshots retained for provenance, not applicable to the updated object counts/controls. New tests results and screenshots in tests/. External fonts deliberately blocked in browser test. No Safari or Firefox verification. See TESTING.md.
+`node baseline/tests/engine.test.js` (archived V6 baseline); `node tests/refined.test.js` (current engine); `python tests/v14_actions.py` and `python tests/v14_regression.py` (Chromium with Playwright; requires `/usr/bin/chromium`). Older V6+ tests and screenshots retained for provenance, not applicable to the updated object counts/controls. New tests results and screenshots in tests/. External fonts deliberately blocked in browser test. No Safari or Firefox verification. See TESTING.md.
 
 UI refinement: selected objects retain both condition choices in the picker as well as the sorting result. Switch in either place without deselecting or re-adding. Both navigation tabs sit within the green header; on narrow screens they form a second row. No scientific data or engine changes in this revision.
 
@@ -38,3 +38,6 @@ Only the sorting hero title and subtitle were changed in both languages. The dat
 ### V13 — participant branding
 - Added the participant-designed two-arrow mark, in exact ivory and green brand colours, to the header and favicon. Original shape retained; transparent margin trimmed. PNG assets in `assets/`; build embeds header and favicon inline so the HTML remains self-contained.
 - Session export identifies V13. No changes to data, routing, workflow or engine.
+
+### V14 — actionable sorting guidance
+All 27 previously unresolved public-bin cases have a separately sourced bilingual action: 11 preparation cases, 11 alternative collection options and 5 conditional general-waste fallbacks. The 79 scenarios and 68 selectable objects are retained. `ACTION-REVIEW.json` contains each action, source IDs and scope. The published public-bin labels, predicates, and rule repair are unchanged: options and fallback recommendations do not become verified rule labels. Collection-map links are external and not a live integration; provider and point-level eligibility must be confirmed. International and Dubai-specific guidance supports preparation and fallback reasoning only, not Al Dhafra acceptance.
