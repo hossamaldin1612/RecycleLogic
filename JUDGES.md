@@ -132,19 +132,21 @@ It retains all 12 known supporting scenarios and excludes both known exceptions;
 | 79 catalog scenarios | **Curated reference/example data**, based on published guidance and explicit scope boundaries; not a live feed, field sample or sensor dataset |
 | Current collection maps, provider links, TAMM and operator contact | **External references**; not integrated live coverage, booking or point-level acceptance verification |
 | Eight distinct user testers | **Real qualitative feedback as documented**: six family members and two friends; two returned after initial changes. Six additional users reported learning/reconsidering assumptions. Not a representative or controlled learning study. |
-| Local stakeholder response | **Real consultation**: Liwa Adventure Tours & Safari reported desert waste concerns and expressed support/openness to collaboration. This correspondence alone is not claimed as proven partnership under the final-day clarification. |
+| Local stakeholder response | **Real consultation**: Liwa Adventure Tours & Safari reported desert waste concerns and expressed support/openness to collaboration. No qualifying collaboration has been established; no partnership bonus is claimed. |
 | Four-week Liwa pilot, signs, contamination/litter audits and expansion | **Proposed**, not deployed, simulated or represented as measured impact |
 
 The MVP does not use fabricated sensor readings, a mock backend or a hidden AI service to produce results. Its scenario data are explicitly a finite reference catalog. Neither site-specific collection acceptance nor actual environmental improvement has been established by the current tests.
 
 ## 6. Supporting evidence and development history
 
+**Partnership bonus:** Not claimed. The Liwa tourism correspondence is included solely as local problem evidence; no qualifying collaboration has been established as of submission.
+
 | Evidence | Link |
 |---|---|
 | Local problem, scientific basis, solution, feasibility and proposed pilot | [Project report](RecycleLogic_Project_Report_Final.pdf) |
 | Concise project presentation | [Pitch deck](RecycleLogic_Pitch_Deck.pdf) |
 | Feedback, iterative changes and retesting | [User testing](RecycleLogic_User_Testing_and_Iterative_Development.pdf) |
-| Local stakeholder correspondence (consultation, not claimed as qualifying partnership by itself) | [Local consultation evidence](RecycleLogic_Local_Partnership_Evidence.pdf) |
+| Local stakeholder correspondence (local problem evidence only; no partnership bonus claimed) | [Local consultation evidence](RecycleLogic_Local_Consultation_Evidence.pdf) |
 | Sources, scope and practical-action mapping | [SOURCES.md](SOURCES.md), [ACTION-REVIEW.json](ACTION-REVIEW.json), [EVIDENCE.md](EVIDENCE.md) |
 | Software verification | [TESTING.md](TESTING.md), [tests](tests/) |
 | Development from Milestone 3 | [README.md](README.md#changes-since-milestone-3), [archived V6 baseline](baseline/), [commit history](https://github.com/hossamaldin1612/RecycleLogic/commits/main/) |

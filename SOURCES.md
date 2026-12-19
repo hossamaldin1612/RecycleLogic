@@ -9,8 +9,8 @@ This annotated register supplements the [Final Project Report](RecycleLogic_Proj
 Survey of 950 residents and 12 focus groups. The project uses the reported information barriers (36.9% did not know what could be recycled; 13.9% did not know how). Emirate-wide results, not an Al Dhafra-only estimate or measured contamination rate.
 
 ### [2] Liwa Adventure Tours & Safari L.L.C. (19 December 2026). Direct email consultation.
-[Source](RecycleLogic_Local_Partnership_Evidence.pdf)
-Firsthand reports of discarded bottles and packaging in the desert, particularly after Liwa Festival; willingness to support and explore collaboration. Qualitative local stakeholder evidence, not proof of sorting-error prevalence, product testing or deployed partnership.
+[Source](RecycleLogic_Local_Consultation_Evidence.pdf)
+Firsthand reports of discarded bottles and packaging in the desert, particularly after Liwa Festival; willingness to support and explore collaboration. Qualitative local stakeholder evidence, not proof of sorting-error prevalence, product testing or qualifying collaboration. No partnership bonus is claimed.
 
 ### [3] Liwa Adventures. Company profile.
 [Source](https://liwaadventures.com/about-us-liwa-desert-safari/)
@@ -225,7 +225,7 @@ All 27 unresolved public-bin scenarios have a separately sourced practical actio
 ## 8. Project-generated evidence
 - [Final Project Report](RecycleLogic_Project_Report_Final.pdf) — synthesis and proposed pilot.
 - [User Testing & Iterative Development](RecycleLogic_User_Testing_and_Iterative_Development.pdf) — eight distinct testers (six family members and two friends); two retested; qualitative self-report only.
-- [Local Partnership Evidence](RecycleLogic_Local_Partnership_Evidence.pdf) — direct correspondence, local insights and expression of support.
+- [Local Consultation Evidence](RecycleLogic_Local_Consultation_Evidence.pdf) — direct correspondence, local insights and expression of support.
 - [TESTING.md](TESTING.md) and [test files](tests/) — automated verification and results; not an empirical environmental accuracy rate.
 - [scenario-audit.json](scenario-audit.json), [verified-candidates.json](verified-candidates.json), [ACTION-REVIEW.json](ACTION-REVIEW.json), [data.js](data.js) — catalog provenance and boundaries.
 - [EVIDENCE.md](EVIDENCE.md) — earlier desk-research map; its pending human-testing and partnership notes reflect the earlier development stage.
