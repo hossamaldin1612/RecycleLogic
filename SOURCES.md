@@ -224,7 +224,7 @@ All 27 unresolved public-bin scenarios have a separately sourced practical actio
 
 ## 8. Project-generated evidence
 - [Final Project Report](RecycleLogic_Project_Report_Final.pdf) — synthesis and proposed pilot.
-- [User Testing & Iterative Development](RecycleLogic_User_Testing_and_Iterative_Development.pdf) — six family testers; two retested; qualitative self-report only.
+- [User Testing & Iterative Development](RecycleLogic_User_Testing_and_Iterative_Development.pdf) — eight distinct testers (six family members and two friends); two retested; qualitative self-report only.
 - [Local Partnership Evidence](RecycleLogic_Local_Partnership_Evidence.pdf) — direct correspondence, local insights and expression of support.
 - [TESTING.md](TESTING.md) and [test files](tests/) — automated verification and results; not an empirical environmental accuracy rate.
 - [scenario-audit.json](scenario-audit.json), [verified-candidates.json](verified-candidates.json), [ACTION-REVIEW.json](ACTION-REVIEW.json), [data.js](data.js) — catalog provenance and boundaries.

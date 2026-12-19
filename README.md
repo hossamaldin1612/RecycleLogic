@@ -1,19 +1,21 @@
 <p align="center"><img src="assets/logo-green.png" width="88" alt="RecycleLogic logo"></p>
 
-# RecycleLogic
+<h1 align="center">RecycleLogic</h1>
+<p align="center"><strong>Better sorting starts with understanding.</strong><br>Waste-sorting guidance and rule-based learning for Al Dhafra.</p>
+<p align="center">Tatweer Hackathon Edition 2 · Environment Track · V14<br>Hossam Eldin Alaswad · Individual submission · 19 December 2026</p>
+<p align="center"><strong><a href="https://hossamaldin1612.github.io/RecycleLogic/">Launch the working MVP</a></strong> · <a href="RecycleLogic_Project_Report_Final.pdf">Project Report</a> · <a href="RecycleLogic_Pitch_Deck.pdf">Pitch Deck</a> · <a href="RecycleLogic_User_Testing_and_Iterative_Development.pdf">User Testing</a> · <a href="RecycleLogic_Local_Partnership_Evidence.pdf">Local Evidence</a></p>
 
-**Better sorting starts with understanding.**
+| 79 defined scenarios | 8 distinct user testers | 3,149 technical session checks |
+| :---: | :---: | :---: |
+| Action-first guidance | 6 family members + 2 friends | 316 additional display checks |
 
-Tatweer Hackathon Edition 2 · Environment Track · Final MVP (V14)  
-Individual submission by Hossam Eldin Alaswad · 19 December 2026
-
-**[Launch the working MVP](https://hossamaldin1612.github.io/RecycleLogic/)** · [Project report](RecycleLogic_Project_Report_Final.pdf) · [User testing](RecycleLogic_User_Testing_and_Iterative_Development.pdf) · [Local partnership evidence](RecycleLogic_Local_Partnership_Evidence.pdf)
+---
 
 ## Quick start — try the MVP in about one minute
 
 Open the [live demo](https://hossamaldin1612.github.io/RecycleLogic/). No installation or sign-in is required. Use English for the examples below; the same workflows are available in Arabic.
 
-1. **Smart Sorting:** select a PET water bottle, an aluminium can and a banana peel (use the search box if needed). Read the grouped destinations and the reason for each recommendation.
+1. **Smart Sorting:** select a PET water bottle, an aluminium can and a banana peel (use the search box if needed). Read the grouped destinations and the prominent What to do action; expand sources for the reasoning.
 2. **Change the condition:** on the water bottle, select **Contains liquid**. Its result changes from the green recycling bin to preparation guidance. Select **Empty and dry** to reverse the change.
 3. **Explore Rules:** open the second tab and select the **All packaging** quick rule. The proposed destination is the green recycling bin. Inspect the exceptions and expand **Examples that match the rule**. The detailed sections show 12 supporting scenarios, 2 known exceptions and 19 unconfirmed/advisory scenarios; the headline counts group similar variants into types.
 4. **Inspect the correction:** scroll to **Rule repair — A more precise rule**. The suggested refinement retains 12/12 known supporting scenarios and excludes both known exceptions within the catalog. This demonstrates why testing a sorting assumption is more informative than simply looking up a material.
@@ -52,9 +54,9 @@ The combination of user-selectable rule testing, explicit uncertainty and audita
 
 ## Evidence from real users
 
-Six family members participated; two tested the working core and returned after improvements. Tester 1's initial difficulty led to clearer onboarding and help; Tester 2's suggestion led to dark mode. Both returning participants reported benefits from the changes. Four additional participants reported learning something new and reconsidering a prior assumption. Their feedback also identified faster access to common items, concise next steps and more precise local data as priorities.
+Eight distinct users participated (six family members and two friends); two tested the working core and returned after improvements. Tester 1's initial difficulty led to clearer onboarding and help; Tester 2's suggestion led to dark mode. Both returning participants reported benefits from the changes. All six additional participants reported learning something new and reconsidering a prior assumption. The two friends valued clear navigation, rule exceptions, reversible conditions and practical preparation guidance. Their feedback identified shorter evidence, clearer mobile comparisons, quick condition filters and more prominent first actions as priorities.
 
-**Final-day action-first refinement:** in response to feedback from Testers 2, 4 and 5, all 79 scenarios now display the next step immediately after the item name, with relevant service links and contact information visible before the explanation. Mobile cards use the full available width for the recommendation. Source details remain expandable. This presentation update was technically tested; no additional user retest or measured learning gain is claimed.
+**Final-day action-first refinement:** in response to feedback from Testers 2, 4 and 5, all 79 scenarios now display the next step immediately after the item name, with relevant service links and contact information visible before the explanation. Mobile cards use the full available width for the recommendation. Source details remain expandable. This presentation update was technically tested. The two friends supplied additional feedback, but no targeted before/after validation of Action First or measured learning gain is claimed.
 
 These are qualitative, self-reported outcomes from a small convenience sample, not a controlled learning study or representative Al Dhafra survey. [Full user testing evidence](RecycleLogic_User_Testing_and_Iterative_Development.pdf).
 
@@ -66,7 +68,7 @@ These are qualitative, self-reported outcomes from a small convenience sample, n
 | Initial difficulty with navigation | Three-step guide, help and clearer navigation |
 | Dark mode requested | Bilingual light/dark interface |
 | Limited action coverage | 27 separately sourced practical actions |
-| 2 family testers | 6 total, including 2 returning testers |
+| 2 family testers | 8 total (6 family, 2 friends), including 2 returning testers |
 | No documented local response | Written local insights and expression of support |
 
 The archived V6+ packaging repair retained 4 of 12 known positives; V14 retains 12 of 12 in the worked example. This is a technical comparison, not a human learning outcome. Earlier versions and test records remain in the repository.
@@ -75,7 +77,7 @@ The archived V6+ packaging repair retained 4 of 12 known positives; V14 retains 
 
 Static, client-side application; no account, backend or paid API required. `data.js` holds the defined scenarios and source-scoped route labels; `engine.js` performs three-valued evaluation, comparisons and bounded repair; `app.js`, `art.js` and `style.css` implement the bilingual interface. `build.py` generates the self-contained `index.html` with embedded artwork and logo. Optional external fonts have offline fallbacks. Exported sessions are local snapshots, not telemetry.
 
-The current test record includes 12 passing engine groups, 432 audit partition checks, 92 repair candidates, 3,149 singleton/pair sessions and 54 bilingual checks across the 27 modified cases. Browser checks use Chromium and include condition changes, undo, responsive layouts and JSON export. These are coverage counts, not environmental accuracy percentages.
+The current test record includes 12 passing engine groups, 432 audit partition checks, 92 repair candidates, 3,149 singleton/pair sessions and 54 bilingual checks across the 27 modified cases, plus 316 Action First display checks. Browser checks use Chromium and include condition changes, undo, responsive layouts and JSON export. These are coverage counts, not environmental accuracy percentages.
 
 ### Run or rebuild locally
 
