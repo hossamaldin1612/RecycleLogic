@@ -9,6 +9,17 @@ Individual submission by Hossam Eldin Alaswad · 19 December 2026
 
 **[Launch the working MVP](https://hossamaldin1612.github.io/RecycleLogic/)** · [Project report](RecycleLogic_Project_Report_Final.pdf) · [User testing](RecycleLogic_User_Testing_and_Iterative_Development.pdf) · [Local partnership evidence](RecycleLogic_Local_Partnership_Evidence.pdf)
 
+## Quick start — try the MVP in about one minute
+
+Open the [live demo](https://hossamaldin1612.github.io/RecycleLogic/). No installation or sign-in is required. Use English for the examples below; the same workflows are available in Arabic.
+
+1. **Smart Sorting:** select a PET water bottle, an aluminium can and a banana peel (use the search box if needed). Read the grouped destinations and the reason for each recommendation.
+2. **Change the condition:** on the water bottle, select **Contains liquid**. Its result changes from the green recycling bin to preparation guidance. Select **Empty and dry** to reverse the change.
+3. **Explore Rules:** open the second tab and select the **All packaging** quick rule. The proposed destination is the green recycling bin. Inspect the exceptions and expand **Examples that match the rule**. The detailed sections show 12 supporting scenarios, 2 known exceptions and 19 unconfirmed/advisory scenarios; the headline counts group similar variants into types.
+4. **Inspect the correction:** scroll to **Rule repair — A more precise rule**. The suggested refinement retains 12/12 known supporting scenarios and excludes both known exceptions within the catalog. This demonstrates why testing a sorting assumption is more informative than simply looking up a material.
+
+Optional: switch to Arabic or dark mode using the header controls. Current local signs and operator instructions always take priority over the reference guidance.
+
 ## Problem and local fit
 
 Waste disposal decisions depend on material, condition, contamination and local service rules. An Abu Dhabi Emirate study of 950 residents reported that 36.9% did not know which materials could be recycled and 13.9% did not know how to recycle. These figures are emirate-wide, not Al Dhafra-only statistics ([study](https://doi.org/10.1080/23251042.2026.2721636)).
@@ -100,6 +111,10 @@ A proposed four-week Liwa pilot would verify local routes with the operator, est
 | [ACTION-REVIEW.json](ACTION-REVIEW.json) | All 27 practical actions with source IDs |
 | [scenario-audit.json](scenario-audit.json) / [verified-candidates.json](verified-candidates.json) | Catalog review and routing evidence |
 | [EVIDENCE.md](EVIDENCE.md) | Earlier desk-research evidence map |
+| [Pitch Deck](RecycleLogic_Pitch_Deck.pdf) | Six-slide overview of the project |
+| [AI Tools Disclosure](AI_TOOLS_DISCLOSURE.md) | AI assistance and participant responsibilities |
+| [MIT License](LICENSE) | Open-source code license |
+| [QR Code](RecycleLogic_QR_Code.png) | Scan to open the live MVP |
 
 ## Scope and limitations
 
