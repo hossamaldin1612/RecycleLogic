@@ -1,4 +1,120 @@
-# RecycleLogic — V14 actionable sorting candidate
+<p align="center"><img src="assets/logo-green.png" width="88" alt="RecycleLogic logo"></p>
+
+# RecycleLogic
+
+**Better sorting starts with understanding.**
+
+Tatweer Hackathon Edition 2 · Environment Track · Final MVP (V14)  
+Individual submission by Hossam Eldin Alaswad · 19 December 2026
+
+**[Launch the working MVP](https://hossamaldin1612.github.io/RecycleLogic/)** · [Project report](RecycleLogic_Project_Report_Final.pdf) · [User testing](RecycleLogic_User_Testing_and_Iterative_Development.pdf) · [Local partnership evidence](RecycleLogic_Local_Partnership_Evidence.pdf)
+
+## Problem and local fit
+
+Waste disposal decisions depend on material, condition, contamination and local service rules. An Abu Dhabi Emirate study of 950 residents reported that 36.9% did not know which materials could be recycled and 13.9% did not know how to recycle. These figures are emirate-wide, not Al Dhafra-only statistics ([study](https://doi.org/10.1080/23251042.2026.2721636)).
+
+On 19 December 2026, Liwa Adventure Tours & Safari L.L.C. reported firsthand observations of discarded plastic bottles, food packaging and other waste in the desert, especially following Liwa Festival. It expressed willingness to support RecycleLogic and explore collaboration. This directly establishes a relevant local concern and a potential channel for responsible-disposal education, not an implemented field partnership or proof that sorting errors cause littering.
+
+RecycleLogic is designed for residents, campers and visitors, complementing existing collection infrastructure by addressing the knowledge and decision-making part of responsible disposal.
+
+## Working MVP
+
+| 68 selectable objects | 79 defined scenarios | 11 reversible condition controls |
+|---|---|---|
+| 27 sourced practical actions for unresolved cases | Arabic and English | Light and dark themes |
+
+### Smart Sorting
+
+Select illustrated waste items, change their actual condition, and receive grouped recommendations with reasons, preparation steps, safety guidance, comparisons and source details. V14 supplies 11 preparation actions, 11 conditional alternative collection options and 5 conditional residual-waste fallbacks for previously unresolved scenarios.
+
+![Smart Sorting screenshot from V14](tests/v14-sort.png)
+
+### Explore Rules — the distinctive contribution
+
+Test a sorting hypothesis instead of merely looking up an item. The engine separates supporting cases, known counterexamples, unconfirmed/advisory cases and missing attributes, then proposes a narrower rule where supported by the catalog.
+
+For the example **all packaging belongs in the green bin**, the defined catalog contains 12 supporting scenarios, 2 known counterexamples and 19 unconfirmed/advisory scenarios. A bounded repair retains all 12 known supporting scenarios and removes both known counterexamples from the repaired subset. This is a catalog-scoped result, not a universal or officially verified recycling rule.
+
+![Explore Rules screenshot from V14](tests/v14-rule.png)
+
+The combination of user-selectable rule testing, explicit uncertainty and auditable repair was not documented in the five reviewed competitor descriptions. This is a scoped comparison, not a global-first claim. See the report and [source register](SOURCES.md).
+
+## Evidence from real users
+
+Six family members participated; two tested the working core and returned after improvements. Tester 1's initial difficulty led to clearer onboarding and help; Tester 2's suggestion led to dark mode. Both returning participants reported benefits from the changes. Four additional participants reported learning something new and reconsidering a prior assumption. Their feedback also identified faster access to common items, concise next steps and more precise local data as priorities.
+
+These are qualitative, self-reported outcomes from a small convenience sample, not a controlled learning study or representative Al Dhafra survey. [Full user testing evidence](RecycleLogic_User_Testing_and_Iterative_Development.pdf).
+
+## Changes since Milestone 3
+
+| Working core / archived V6 | Final MVP V14 |
+|---|---|
+| 39 scenarios | 79 scenarios, 68 selectable objects |
+| Initial difficulty with navigation | Three-step guide, help and clearer navigation |
+| Dark mode requested | Bilingual light/dark interface |
+| Limited action coverage | 27 separately sourced practical actions |
+| 2 family testers | 6 total, including 2 returning testers |
+| No documented local response | Written local insights and expression of support |
+
+The archived V6+ packaging repair retained 4 of 12 known positives; V14 retains 12 of 12 in the worked example. This is a technical comparison, not a human learning outcome. Earlier versions and test records remain in the repository.
+
+## Technical implementation and verification
+
+Static, client-side application; no account, backend or paid API required. `data.js` holds the defined scenarios and source-scoped route labels; `engine.js` performs three-valued evaluation, comparisons and bounded repair; `app.js`, `art.js` and `style.css` implement the bilingual interface. `build.py` generates the self-contained `index.html` with embedded artwork and logo. Optional external fonts have offline fallbacks. Exported sessions are local snapshots, not telemetry.
+
+The current test record includes 12 passing engine groups, 432 audit partition checks, 92 repair candidates, 3,149 singleton/pair sessions and 54 bilingual checks across the 27 modified cases. Browser checks use Chromium and include condition changes, undo, responsive layouts and JSON export. These are coverage counts, not environmental accuracy percentages.
+
+### Run or rebuild locally
+
+Open `index.html` in a browser (or serve the folder using a local HTTP server). To regenerate after editing source files:
+
+```sh
+python build.py
+node tests/refined.test.js
+node tests/language-review.test.js
+```
+
+Optional browser tests (Python Playwright and Chromium required; scripts expect `/usr/bin/chromium`):
+
+```sh
+python tests/v14_actions.py
+python tests/v14_regression.py
+python tests/v14_workflows.py
+```
+
+See [TESTING.md](TESTING.md) for detailed records. Archived tests and screenshots describe earlier revisions and are retained for provenance.
+
+## Feasibility and expected impact
+
+A proposed four-week Liwa pilot would verify local routes with the operator, establish baseline contamination and litter observations, distribute approved bilingual QR signs through a willing host, and repeat equivalent observations. Existing static hosting requires no incremental paid API; printing ten signs is provisionally estimated at AED 50–150, excluding unpriced staff, approvals, maintenance and audit costs. Neither a pilot nor cost or environmental savings has yet been measured. Details are in the project report.
+
+## Evidence and reference files
+
+| File | Purpose |
+|---|---|
+| [Final Project Report](RecycleLogic_Project_Report_Final.pdf) | Problem, innovation, implementation, evaluation and feasibility |
+| [User Testing & Iterative Development](RecycleLogic_User_Testing_and_Iterative_Development.pdf) | Anonymized feedback, changes and retesting |
+| [Local Partnership Evidence](RecycleLogic_Local_Partnership_Evidence.pdf) | Local consultation and written expression of support |
+| [SOURCES.md](SOURCES.md) | Annotated source register and V14 case-to-source index |
+| [TESTING.md](TESTING.md) / [tests](tests/) | Technical tests and records |
+| [ACTION-REVIEW.json](ACTION-REVIEW.json) | All 27 practical actions with source IDs |
+| [scenario-audit.json](scenario-audit.json) / [verified-candidates.json](verified-candidates.json) | Catalog review and routing evidence |
+| [EVIDENCE.md](EVIDENCE.md) | Earlier desk-research evidence map |
+
+## Scope and limitations
+
+RecycleLogic is an independent educational decision-support prototype, not an official Tadweer product or live collection-point directory. Its primary public-bin reference is published 2023 guidance. Current signs and operator instructions take priority. Private-provider options and comparative international guidance do not prove Al Dhafra acceptance; uncertainty is not rejection, and practical fallback actions remain separate from rule truth labels. No physical-device/browser matrix, current point-level acceptance survey, representative learning trial or measured environmental impact is claimed. Human testing is documented separately from the earlier technical records. The local stakeholder has expressed support; no deployed pilot is claimed.
+
+For current Tadweer service details, the November 2026 announcement publishes **800 555** ([official source](https://www.tadweer.ae/media/al-dhafra-mobilisation-awareness-campaign-tajmeee-waste-collection)).
+
+## Development history
+
+The detailed revision notes below are preserved from the V14 candidate README; references to then-pending publication or testing describe those historical stages, not the final submission status.
+
+<details>
+<summary>Archived development notes (V14 candidate README)</summary>
+
+### RecycleLogic — V14 actionable sorting candidate
 
 A two-workflow static website: Smart Sorting and Explore Rules. Download/open `index.html` directly; no server needed. External fonts are optional; fallback fonts work offline. To edit, use data.js, engine.js, app.js, art.js and style.css, then `python build.py` to regenerate the self-contained page. Publish the root index.html to the existing GitHub Pages repository only after review.
 
@@ -41,3 +157,5 @@ Only the sorting hero title and subtitle were changed in both languages. The dat
 
 ### V14 — actionable sorting guidance
 All 27 previously unresolved public-bin cases have a separately sourced bilingual action: 11 preparation cases, 11 alternative collection options and 5 conditional general-waste fallbacks. The 79 scenarios and 68 selectable objects are retained. `ACTION-REVIEW.json` contains each action, source IDs and scope. The published public-bin labels, predicates, and rule repair are unchanged: options and fallback recommendations do not become verified rule labels. Collection-map links are external and not a live integration; provider and point-level eligibility must be confirmed. International and Dubai-specific guidance supports preparation and fallback reasoning only, not Al Dhafra acceptance.
+
+</details>
